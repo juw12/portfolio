@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-11-30",
+  "label": "Monday, November 30, 2026",
+  "headline": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+  "lede": "AI models and chip supply chains face scrutiny as ethical, legal, and technical challenges emerge.",
+  "url": "./2026-11-30.html",
+  "stories": 9
+ },
+ {
   "date": "2026-11-29",
   "label": "Sunday, November 29, 2026",
   "headline": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
