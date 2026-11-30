@@ -258,12 +258,12 @@
       <category>3d</category><category>architecture</category><category>cost-estimation</category><category>i18n</category><category>interior-design</category>
     </item>
     <item>
-      <title>Hexbane</title>
+      <title>Goalie</title>
       <link>https://juwenlie.pages.dev/#projects</link>
       <guid isPermaLink="false">juwenlie-project-hexbane</guid>
       <pubDate>Tue, 10 Nov 2026 06:01:28 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/hexbane-card.jpg" alt="Hexbane Scan page in dark mode: three gates (load, call, chat) above a paste box and a drop zone for skill folders and MCP configs" width="600"></p><p>Break the hex: scan AI agent skills and MCP servers before you trust them</p>]]></description>
-      <jl:summary>Break the hex: scan AI agent skills and MCP servers before you trust them</jl:summary>
+      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/hexbane-card.jpg" alt="Goalie Scan page in dark mode: three gates (load, call, chat) above a paste box and a drop zone for skill folders and MCP configs" width="600"></p><p>Goalie: scan AI agent skills and MCP servers before you trust them, then guard them</p>]]></description>
+      <jl:summary>Goalie: scan AI agent skills and MCP servers before you trust them, then guard them</jl:summary>
       <enclosure url="https://juwenlie.pages.dev/assets/projects/hexbane-card.jpg" type="image/jpeg" length="0"/>
       <category>agent-skills</category><category>ai-security</category><category>github-action</category><category>llm-security</category><category>mcp</category>
     </item>
