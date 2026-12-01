@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-01",
+  "label": "Tuesday, December 1, 2026",
+  "headline": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+  "lede": "AI firms are advancing models, cryptography, and tools as legal and technical challenges emerge.",
+  "url": "./2026-12-01.html",
+  "stories": 20
+ },
+ {
   "date": "2026-11-30",
   "label": "Monday, November 30, 2026",
   "headline": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
