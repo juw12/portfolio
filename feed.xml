@@ -5,8 +5,18 @@
     <link>https://juwenlie.pages.dev/hi/</link>
     <description>New engineering tools, CAD models and side projects from Juwen Lie.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 22 Nov 2026 14:56:29 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 02:39:12 +0000</lastBuildDate>
     <atom:link href="https://juwenlie.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Makerstall</title>
+      <link>https://juwenlie.pages.dev/#projects</link>
+      <guid isPermaLink="false">juwenlie-project-makerstall</guid>
+      <pubDate>Fri, 04 Dec 2026 02:39:12 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/makerstall-card.jpg" alt="Makerstall showing Juwen Lie&#x27;s stall: a dark card with 78 projects, 5 stars, and bars for TinyLaunch, Product Hunt and PeerPush listings" width="600"></p><p>Every maker gets a stall: all of a maker&#x27;s projects, prices and listings on one page.</p>]]></description>
+      <jl:summary>Every maker gets a stall: all of a maker&#x27;s projects, prices and listings on one page.</jl:summary>
+      <enclosure url="https://juwenlie.pages.dev/assets/projects/makerstall-card.jpg" type="image/jpeg" length="0"/>
+      <category>marketplace</category><category>makers</category><category>github</category><category>pwa</category><category>vanilla-js</category>
+    </item>
     <item>
       <title>Talos</title>
       <link>https://juwenlie.pages.dev/#projects</link>
@@ -296,16 +306,6 @@
       <jl:summary>A calm pixel Pokedex you use every day: habits, focus, a partner with feelings, web or Windows app.</jl:summary>
       <enclosure url="https://juwenlie.pages.dev/assets/projects/pocketdex-card.jpg" type="image/jpeg" length="0"/>
       <category>PWA</category><category>offline-first</category><category>pixel art</category><category>habit tracker</category><category>three.js</category><category>Windows app</category><category>desktop buddy</category>
-    </item>
-    <item>
-      <title>Hoki</title>
-      <link>https://juwenlie.pages.dev/#projects</link>
-      <guid isPermaLink="false">juwenlie-project-hoki</guid>
-      <pubDate>Sun, 08 Nov 2026 04:55:57 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/hoki-card.jpg" alt="Hoki in dark mode: a calico lucky cat holding a gold 福 coin waves its paw inside a round moon-gate scene with red lanterns, next to a luck card showing today&#x27;s count, a boost bar and buttons for Add to home screen and Desktop widget" width="600"></p><p>A calm, waving Chinese lucky cat for your phone home screen and Windows desktop. Tap it for a luck boost.</p>]]></description>
-      <jl:summary>A calm, waving Chinese lucky cat for your phone home screen and Windows desktop. Tap it for a luck boost.</jl:summary>
-      <enclosure url="https://juwenlie.pages.dev/assets/projects/hoki-card.jpg" type="image/jpeg" length="0"/>
-      <category>pwa</category><category>lucky-cat</category><category>desktop-widget</category><category>svg</category>
     </item>
   </channel>
 </rss>
