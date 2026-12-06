@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-06",
+  "label": "Sunday, December 6, 2026",
+  "headline": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+  "lede": "Security flaws, AI competition, and hardware challenges dominate today's tech news.",
+  "url": "./2026-12-06.html",
+  "stories": 18
+ },
+ {
   "date": "2026-12-05",
   "label": "Saturday, December 5, 2026",
   "headline": "Jensen Huang testimony shows national security commitment, Nvidia says",
