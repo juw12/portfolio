@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-07",
+  "label": "Monday, December 7, 2026",
+  "headline": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+  "lede": "Major AI security risks and breakthroughs dominate today's tech news, with implications for internet safety and mathematical research.",
+  "url": "./2026-12-07.html",
+  "stories": 14
+ },
+ {
   "date": "2026-12-06",
   "label": "Sunday, December 6, 2026",
   "headline": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
