@@ -18,7 +18,7 @@
 #endif
 
 [Setup]
-AppId={{E81247BA-698B-569E-A6DE-E1E1C366EEFB}
+AppId={{1F27348A-AFB8-5C36-B25A-D91285531FBB}
 AppName=Townsquare3D
 AppVersion={#AppVersion}
 AppVerName=Townsquare3D {#AppVersion}
