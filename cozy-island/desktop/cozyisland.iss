@@ -18,7 +18,7 @@
 #endif
 
 [Setup]
-AppId={{E81247BA-698B-569E-A6DE-E1E1C366EEFB}
+AppId={{514E38C8-EDF0-5156-9180-82B6DC3134B8}
 AppName=CozyIsland
 AppVersion={#AppVersion}
 AppVerName=CozyIsland {#AppVersion}
