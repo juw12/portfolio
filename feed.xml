@@ -5,8 +5,18 @@
     <link>https://juwenlie.pages.dev/hi/</link>
     <description>New engineering tools, CAD models and side projects from Juwen Lie.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:16:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:46:52 +0000</lastBuildDate>
     <atom:link href="https://juwenlie.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sunting</title>
+      <link>https://juwenlie.pages.dev/#projects</link>
+      <guid isPermaLink="false">juwenlie-project-sunting</guid>
+      <pubDate>Wed, 09 Dec 2026 02:46:52 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/sunting-card.jpg" alt="Sunting review board: a numbered list of cuts, each with a thumbnail, the clip name, the reason it was picked and Good, Fix, Drop and Swap shot buttons, next to a preview panel." width="600"></p><p>Local AI video editor for Sony a6400 clips: scores shots, cuts a diary-style video, shows every cut on a review board.</p>]]></description>
+      <jl:summary>Local AI video editor for Sony a6400 clips: scores shots, cuts a diary-style video, shows every cut on a review board.</jl:summary>
+      <enclosure url="https://juwenlie.pages.dev/assets/projects/sunting-card.jpg" type="image/jpeg" length="0"/>
+      <category>video editor</category><category>ffmpeg</category><category>Whisper</category><category>Remotion</category><category>Python</category>
+    </item>
     <item>
       <title>Self-building monthly report</title>
       <link>https://juwenlie.pages.dev/#projects</link>
@@ -296,16 +306,6 @@
       <jl:summary>Goalie: scan AI agent skills and MCP servers before you trust them, then guard them</jl:summary>
       <enclosure url="https://juwenlie.pages.dev/assets/projects/hexbane-card.jpg" type="image/jpeg" length="0"/>
       <category>agent-skills</category><category>ai-security</category><category>github-action</category><category>llm-security</category><category>mcp</category>
-    </item>
-    <item>
-      <title>Reda</title>
-      <link>https://juwenlie.pages.dev/#projects</link>
-      <guid isPermaLink="false">juwenlie-project-reda</guid>
-      <pubDate>Tue, 10 Nov 2026 05:35:52 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/reda-card.jpg" alt="Reda Today screen in dark mode: a 3 of 6 hives score for today, a seven-day welt chart and today&#x27;s cetirizine dose ticked" width="600"></p><p>Hives companion: two-tap diary, allergy-or-not in 7 questions, photo-guided self-tests and a Telegram reminder bot.</p>]]></description>
-      <jl:summary>Hives companion: two-tap diary, allergy-or-not in 7 questions, photo-guided self-tests and a Telegram reminder bot.</jl:summary>
-      <enclosure url="https://juwenlie.pages.dev/assets/projects/reda-card.jpg" type="image/jpeg" length="0"/>
-      <category>health</category><category>pwa</category><category>offline</category><category>indonesia</category><category>urticaria</category>
     </item>
   </channel>
 </rss>
