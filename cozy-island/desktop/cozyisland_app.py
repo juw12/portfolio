@@ -313,6 +313,27 @@ def bring_to_front(window):
     window.show()
 
 
+def keep_runtime_files_free():
+    """Windows: the web view's own processes must not load files from this app's folder.
+
+    The packaged app tells Windows to look for DLLs in its _internal folder first, and every program it starts
+    inherits that. The web view (msedgewebview2.exe) then loads VCRUNTIME140.dll and VCRUNTIME140_1.dll from
+    there and holds them for a minute or two after the window is closed: an uninstall in that time leaves the
+    two files behind, and a reinstall fails on them (seen on Windows 10, 9 Dec 2026). So: load everything the
+    window itself needs first, then give Windows its usual search order back before the web view starts.
+    """
+    if sys.platform != "win32" or not getattr(sys, "frozen", False):
+        return
+    try:
+        import ctypes
+
+        import webview.platforms.winforms  # noqa: F401  (loads .NET, WinForms and the WebView2 assemblies)
+
+        ctypes.windll.kernel32.SetDllDirectoryW(None)
+    except Exception as error:
+        log("the DLL search order was left as it is: %s" % error)
+
+
 def write_report(path, **fields):
     fields.setdefault("pid", os.getpid())
     fields.setdefault("version", VERSION)
@@ -399,6 +420,7 @@ def run_window(url, folder, report_path):
         # Automated checks use a throwaway profile so they never touch a person's own data.
         base = os.path.dirname(os.path.abspath(report_path)) if report_path else folder
         storage = os.path.join(base, "WebView2")
+    keep_runtime_files_free()
     try:
         webview.start(gui=gui, private_mode=False, storage_path=storage)
     except Exception as error:
