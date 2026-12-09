@@ -14,10 +14,12 @@ import argparse
 import json
 import os
 import platform
+import re
 import shutil
 import subprocess
 import sys
 import time
+import uuid
 import zipfile
 
 DESKTOP = os.path.dirname(os.path.abspath(__file__))
@@ -43,6 +45,31 @@ WINDOWS_VERSION_INFO = """VSVersionInfo(
   ]
 )
 """
+
+
+# Windows knows an installed app by the AppId in townsquare3d.iss: its folder, its line in Settings > Apps, its updates.
+# Two apps with one id install into the same folder and remove each other (60 installers shared one id until
+# 9 Dec 2026: juw12/projects#173). So the id is derived from where this app lives and nothing else is accepted.
+APP_ID_SOURCE = "https://github.com/juw12/portfolio/tree/main/townsquare-3d"
+
+
+def check_app_id():
+    """Stop when townsquare3d.iss does not carry this app's own id, or when this folder was copied to another place."""
+    expected = str(uuid.uuid5(uuid.NAMESPACE_URL, APP_ID_SOURCE)).upper()
+    with open(os.path.join(DESKTOP, "townsquare3d.iss"), encoding="utf-8-sig") as handle:
+        found = re.search(r"^AppId=\{\{([0-9A-Fa-f-]{36})\}\s*$", handle.read(), re.MULTILINE)
+    if not found or found.group(1).upper() != expected:
+        raise SystemExit(
+            "townsquare3d.iss: AppId must be {{%s} (this app's own id); a copied id makes Setup install over "
+            "another app" % expected)
+    home = APP_ID_SOURCE.split("/tree/", 1)[1].split("/", 1)[1]
+    built_in = os.environ.get("GITHUB_REPOSITORY", "").split("/")[-1]
+    here = os.path.dirname(DESKTOP).replace(os.sep, "/")
+    if (built_in and built_in.lower() != APP_ID_SOURCE.split("/")[4].lower()) or not here.endswith("/" + home):
+        raise SystemExit(
+            "This desktop folder was copied from %s. Give the copy an id of its own: set APP_ID_SOURCE to this "
+            "app's address and AppId in townsquare3d.iss to uuid5(NAMESPACE_URL, APP_ID_SOURCE)" % home)
+    return expected
 
 
 def read_version():
@@ -150,6 +177,7 @@ def main():
     parser.add_argument("--require-installer", action="store_true",
                         help="Windows: fail if Inno Setup is missing instead of building only the portable zip")
     args = parser.parse_args()
+    check_app_id()
     if sys.platform not in ("win32", "darwin"):
         raise SystemExit("Townsquare3D desktop builds are made on Windows and macOS")
     try:

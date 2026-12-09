@@ -71,3 +71,25 @@ begin
   if FileExists(ExpandConstant('{app}\CozyIsland.exe')) then
     Exec(ExpandConstant('{app}\CozyIsland.exe'), '--stop', '', SW_HIDE, ewWaitUntilTerminated, ResultCode);
 end;
+
+procedure CurUninstallStepChanged(CurUninstallStep: TUninstallStep);
+var
+  Attempt: Integer;
+  Folder: String;
+begin
+  { CozyIsland.exe ran from this folder a moment ago (--stop above, or a window that was just closed). Windows can
+    hold its runtime files for a second or two after it ends, and they would stay behind. Try again for up to
+    ten seconds. Only the app's own _internal folder is removed this way, never anything else in the folder;
+    what a person saved is kept outside this folder and stays. }
+  if CurUninstallStep <> usPostUninstall then
+    Exit;
+  Folder := ExpandConstant('{app}');
+  for Attempt := 1 to 20 do
+  begin
+    if not DirExists(Folder) then
+      Break;
+    Sleep(500);
+    DelTree(Folder + '\_internal', True, True, True);
+    RemoveDir(Folder);
+  end;
+end;
