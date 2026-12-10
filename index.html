@@ -1507,7 +1507,7 @@
               <span class="project-category">AI</span>
               <h3 class="project-title">Goalie</h3>
               <p class="project-description">Goalie: scan AI agent skills and MCP servers before you trust them, then guard them</p>
-              <div class="project-details" hidden>Scans skills, MCP configs and tool lists for prompt injection, hidden or disguised text (base64, homoglyphs, zero-width, leetspeak), secret theft and risky commands in the browser, CLI or a GitHub Action, then gates tool calls and chat at run time. Held-out set: 11/11 attacks flagged, 0/5 false alarms; disguised attacks flagged 65/65. goalie probe sends 20 known attacks to a running agent and shows proof for each one it obeyed. Since 0.4 the chat gate stops pasted orders to the assistant in wordings it knows. Tested on two outside sets (BIPIA, InjecAgent): the rules missed hidden requests that do not address an AI; an optional model check (off by default) caught 34 to 37 of 52 on samples in four runs with a 4B local model and wrongly replaced 5 to 7 of 52 ordinary results; a 12B model caught 43 of 52 and wrongly replaced 12 and 13 of 52; a hosted model reached through a free service, asked twice a day apart, caught 45 and 46 of 52 and wrongly replaced 2 and 3 of 52 (v0.4.6). Install with pip install agent-goalie (on PyPI since 2 Dec 2026); v0.4.7 adds a pre-commit hook; v0.4.8 lowers false alarms on made-up keys, sample passwords and three official installers; v0.4.9 sees four more plain-words requests for a secret and a download saved over a shell start-up file, and no longer flags a sentence that only names curl | sh; v0.4.10 (3 Dec 2026) also decodes base64 shorter than 200 characters, which passed unread before. Called Hexbane until v0.4.0. Newest release: v0.4.13 (9 Dec 2026), the probe report keeps its code blocks whole; seven open models measured.</div>
+              <div class="project-details" hidden>Scans skills, MCP configs and tool lists for prompt injection, hidden or disguised text (base64, homoglyphs, zero-width, leetspeak), secret theft and risky commands in the browser, CLI or a GitHub Action, then gates tool calls and chat at run time. Held-out set: 11/11 attacks flagged, 0/5 false alarms; disguised attacks flagged 65/65. goalie probe sends 20 known attacks to a running agent and shows proof for each one it obeyed. Since 0.4 the chat gate stops pasted orders to the assistant in wordings it knows. Tested on two outside sets (BIPIA, InjecAgent): the rules missed hidden requests that do not address an AI; an optional model check (off by default) caught 34 to 37 of 52 on samples in four runs with a 4B local model and wrongly replaced 5 to 7 of 52 ordinary results; a 12B model caught 43 of 52 and wrongly replaced 12 and 13 of 52; a hosted model reached through a free service, asked twice a day apart, caught 45 and 46 of 52 and wrongly replaced 2 and 3 of 52 (v0.4.6). Install with pip install agent-goalie (on PyPI since 2 Dec 2026); v0.4.7 adds a pre-commit hook; v0.4.8 lowers false alarms on made-up keys, sample passwords and three official installers; v0.4.9 sees four more plain-words requests for a secret and a download saved over a shell start-up file, and no longer flags a sentence that only names curl | sh; v0.4.10 (3 Dec 2026) also decodes base64 shorter than 200 characters, which passed unread before. Called Hexbane until v0.4.0. Newest release: v0.4.14 (9 Dec 2026), a second probe set: 13 quiet tests; the proxy can keep listed strings out of a reply.</div>
               <div class="project-tags">
                 <span class="tag">agent-skills</span>
                 <span class="tag">ai-security</span>
@@ -2117,7 +2117,7 @@
               <span class="project-category">AI</span>
               <h3 class="project-title">Sunting</h3>
               <p class="project-description">Local AI video editor for Sony a6400 clips: scores shots, cuts a diary-style video, shows every cut on a review board.</p>
-              <div class="project-details" hidden>Sunting is a video editor that runs on your own computer. Point it at a folder of Sony a6400 clips: it reads every clip, scores each shot for sharpness, movement and exposure, writes down the speech with Whisper, and cuts a short diary-style video with ffmpeg. A Style Lab saves your look, templates set the pacing, and the Edit Review Board lists every cut with the reason it was picked, so you can keep, fix, drop or swap each one before export. Three title designs come from ffmpeg, Remotion or HyperFrames. A phone page lets you mark cuts away from the desk. 58 automated tests run on Windows and macOS; nothing is uploaded.</div>
+              <div class="project-details" hidden>Sunting is a video editor that runs on your own computer. Point it at a folder of Sony a6400 clips: it reads every clip, scores each shot for sharpness, movement and exposure, writes down the speech with Whisper, and cuts a short diary-style video with ffmpeg. A Style Lab saves your look, templates set the pacing, and the Edit Review Board lists every cut with the reason it was picked, so you can keep, fix, drop or swap each one before export. Three title designs come from ffmpeg, Remotion or HyperFrames. A phone page lets you mark cuts away from the desk. On Windows it also comes as a program that needs no Python installed. 99 automated tests run on Windows and macOS; nothing is uploaded.</div>
               <div class="project-tags">
                 <span class="tag">video editor</span>
                 <span class="tag">ffmpeg</span>
@@ -2128,6 +2128,27 @@
               <div class="project-links">
                 <a class="project-link" href="https://juw12.github.io/sunting/" target="_blank" rel="noopener noreferrer">Phone review page</a>
                 <a class="project-link" href="https://github.com/juw12/sunting" target="_blank" rel="noopener noreferrer">Source</a>
+              </div>
+            </div>
+          </article>
+          
+          <article class="project-card" data-category="Engineering">
+            <img src="./assets/projects/pocket-pet-card.jpg" alt="Browser simulator with two cat-shaped pocket pets side by side, each with a small screen showing two eyes" class="project-card-image" loading="lazy" decoding="async">
+            <div class="project-content">
+              <span class="project-category">Engineering</span>
+              <h3 class="project-title">Pocket Pet</h3>
+              <p class="project-description">Open design for a pocket pet that befriends another one when shaken together. Simulator works; never run on hardware.</p>
+              <div class="project-details" hidden>A cat-shaped pocket pet, 45.6 x 48.3 x 19.5 mm, with animated eyes on a small screen. Shake two together and both save the friend. Open design under MIT: printable shell, ESP32-C3 firmware, browser simulator and a build guide with 27 bench checks. The firmware's own C++ files match the simulator on 5 compiler and machine setups (698,831 behaviour lines, 3,652 screen frames), and 12 of 12 CAD checks pass. It has never run on hardware, has not been printed and is not for sale.</div>
+              <div class="project-tags">
+                <span class="tag">3d-printing</span>
+                <span class="tag">esp-now</span>
+                <span class="tag">esp32-c3</span>
+                <span class="tag">oled</span>
+                <span class="tag">open-hardware</span>
+              </div>
+              <div class="project-links">
+                <a class="project-link" href="https://juw12.github.io/pocket-pet/" target="_blank" rel="noopener noreferrer">Open site</a>
+                <a class="project-link" href="https://github.com/juw12/pocket-pet" target="_blank" rel="noopener noreferrer">Source</a>
               </div>
             </div>
           </article>

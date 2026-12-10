@@ -5,8 +5,18 @@
     <link>https://juwenlie.pages.dev/hi/</link>
     <description>New engineering tools, CAD models and side projects from Juwen Lie.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 02:46:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:39:42 +0000</lastBuildDate>
     <atom:link href="https://juwenlie.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pocket Pet</title>
+      <link>https://juwenlie.pages.dev/#projects</link>
+      <guid isPermaLink="false">juwenlie-project-pocket-pet</guid>
+      <pubDate>Thu, 10 Dec 2026 02:39:42 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/pocket-pet-card.jpg" alt="Browser simulator with two cat-shaped pocket pets side by side, each with a small screen showing two eyes" width="600"></p><p>Open design for a pocket pet that befriends another one when shaken together. Simulator works; never run on hardware.</p>]]></description>
+      <jl:summary>Open design for a pocket pet that befriends another one when shaken together. Simulator works; never run on hardware.</jl:summary>
+      <enclosure url="https://juwenlie.pages.dev/assets/projects/pocket-pet-card.jpg" type="image/jpeg" length="0"/>
+      <category>3d-printing</category><category>esp-now</category><category>esp32-c3</category><category>oled</category><category>open-hardware</category>
+    </item>
     <item>
       <title>Sunting</title>
       <link>https://juwenlie.pages.dev/#projects</link>
@@ -296,16 +306,6 @@
       <jl:summary>Room photo to priced 3D plan, with an architect that fixes what it flags</jl:summary>
       <enclosure url="https://juwenlie.pages.dev/assets/projects/ruang-card.jpg" type="image/jpeg" length="0"/>
       <category>3d</category><category>architecture</category><category>cost-estimation</category><category>i18n</category><category>interior-design</category>
-    </item>
-    <item>
-      <title>Goalie</title>
-      <link>https://juwenlie.pages.dev/#projects</link>
-      <guid isPermaLink="false">juwenlie-project-hexbane</guid>
-      <pubDate>Tue, 10 Nov 2026 06:01:28 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/hexbane-card.jpg" alt="Goalie Scan page in dark mode: three gates (load, call, chat) above a paste box and a drop zone for skill folders and MCP configs" width="600"></p><p>Goalie: scan AI agent skills and MCP servers before you trust them, then guard them</p>]]></description>
-      <jl:summary>Goalie: scan AI agent skills and MCP servers before you trust them, then guard them</jl:summary>
-      <enclosure url="https://juwenlie.pages.dev/assets/projects/hexbane-card.jpg" type="image/jpeg" length="0"/>
-      <category>agent-skills</category><category>ai-security</category><category>github-action</category><category>llm-security</category><category>mcp</category>
     </item>
   </channel>
 </rss>
