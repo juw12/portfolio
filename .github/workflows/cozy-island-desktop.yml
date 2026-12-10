@@ -191,7 +191,12 @@ jobs:
             echo "Built from ${GITHUB_SHA::7}."
           } >> notes.md
           if gh release view cozy-island-desktop --repo "$REPO" > /dev/null 2>&1; then
-            gh release upload cozy-island-desktop $FILES SHA256SUMS.txt --clobber --repo "$REPO"
+            # GitHub can answer a release call with a server error ("HTTP 502"): try again before failing.
+            for attempt in 1 2 3 4; do
+              if gh release upload cozy-island-desktop $FILES SHA256SUMS.txt --clobber --repo "$REPO"; then break; fi
+              if [ "$attempt" = 4 ]; then exit 1; fi
+              sleep 15
+            done
             gh release edit cozy-island-desktop --notes-file notes.md --repo "$REPO"
           else
             gh release create cozy-island-desktop $FILES SHA256SUMS.txt --title "Cozy Island for Windows and Mac" \
