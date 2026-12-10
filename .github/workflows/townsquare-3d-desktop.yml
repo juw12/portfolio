@@ -19,10 +19,10 @@ on:
   workflow_dispatch:
     inputs:
       systems:
-        description: Which apps to build (windows = Windows alone, the release keeps its Mac files)
+        description: Which apps to build (windows = Windows alone, mac = the Mac apps alone; the release keeps the files that were not built)
         type: choice
         default: all
-        options: [all, windows]
+        options: [all, windows, mac]
 
 permissions:
   contents: read
@@ -36,9 +36,10 @@ jobs:
     name: Desktop (${{ matrix.name }})
     strategy:
       fail-fast: false
-      # All of them, unless it was started by hand for Windows alone (then the release keeps its Mac files).
+      # All of them, unless it was started by hand for Windows alone or the Mac apps alone (then the release keeps
+      # the files of the other system).
       matrix:
-        include: ${{ fromJSON(inputs.systems == 'windows' && '[{"name":"Windows","os":"windows-latest"}]' || '[{"name":"Windows","os":"windows-latest"},{"name":"macOS Apple silicon","os":"macos-15"},{"name":"macOS Intel","os":"macos-15-intel"}]') }}
+        include: ${{ fromJSON(inputs.systems == 'windows' && '[{"name":"Windows","os":"windows-latest"}]' || inputs.systems == 'mac' && '[{"name":"macOS Apple silicon","os":"macos-15"},{"name":"macOS Intel","os":"macos-15-intel"}]' || '[{"name":"Windows","os":"windows-latest"},{"name":"macOS Apple silicon","os":"macos-15"},{"name":"macOS Intel","os":"macos-15-intel"}]') }}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 30
     steps:
