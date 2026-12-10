@@ -116,7 +116,14 @@ jobs:
           test "$(plutil -extract CFBundleShortVersionString raw "$APP/Contents/Info.plist")" = "$(python3 -c 'import json; print(json.load(open("townsquare-3d/desktop/shell.json"))["version"])')"
           echo "Architecture: $(lipo -archs "$APP/Contents/MacOS/Townsquare3D")"
           codesign --verify --deep --verbose=2 "$APP"
-          for image in townsquare-3d/desktop/dist/*.dmg; do hdiutil verify "$image"; done
+          for image in townsquare-3d/desktop/dist/*.dmg; do
+            # macOS can still be scanning a new image ("Resource temporarily unavailable"): try again before failing.
+            for attempt in 1 2 3 4; do
+              if hdiutil verify "$image"; then break; fi
+              if [ "$attempt" = 4 ]; then exit 1; fi
+              sleep 15
+            done
+          done
       - uses: actions/upload-artifact@v7
         with:
           name: Townsquare3D-${{ runner.os }}-${{ runner.arch }}
