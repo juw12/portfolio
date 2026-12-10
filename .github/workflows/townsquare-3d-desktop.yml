@@ -117,9 +117,13 @@ jobs:
           echo "Architecture: $(lipo -archs "$APP/Contents/MacOS/Townsquare3D")"
           codesign --verify --deep --verbose=2 "$APP"
           for image in townsquare-3d/desktop/dist/*.dmg; do
-            # macOS can still be scanning a new image ("Resource temporarily unavailable"): try again before failing.
+            # Another process on the Mac can hold a new image for a minute or more ("Resource temporarily unavailable").
+            # Then the holder is printed and a copy of the image is checked instead: the same bytes, held by nobody.
             for attempt in 1 2 3 4; do
               if hdiutil verify "$image"; then break; fi
+              echo "Held by:"; sudo lsof -- "$image" || true; pgrep -fl XProtect || true
+              copy="${RUNNER_TEMP:-/tmp}/$(basename "$image")"
+              if cp "$image" "$copy" && cmp "$image" "$copy" && hdiutil verify "$copy"; then rm -f "$copy"; break; fi
               if [ "$attempt" = 4 ]; then exit 1; fi
               sleep 15
             done
