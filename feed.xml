@@ -5,8 +5,28 @@
     <link>https://juwenlie.pages.dev/hi/</link>
     <description>New engineering tools, CAD models and side projects from Juwen Lie.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 02:39:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:47:03 +0000</lastBuildDate>
     <atom:link href="https://juwenlie.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kuping</title>
+      <link>https://juwenlie.pages.dev/#projects</link>
+      <guid isPermaLink="false">juwenlie-project-kuping</guid>
+      <pubDate>Fri, 11 Dec 2026 14:47:03 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/kuping-card.jpg" alt="CAD views of the Kuping tag: front with screen window and level bars, the closed shell, and the open shell with its parts" width="600"></p><p>Open design for a clip-on tag that shows how loud it is and how much of your week&#x27;s safe sound is used. Never built.</p>]]></description>
+      <jl:summary>Open design for a clip-on tag that shows how loud it is and how much of your week&#x27;s safe sound is used. Never built.</jl:summary>
+      <enclosure url="https://juwenlie.pages.dev/assets/projects/kuping-card.jpg" type="image/jpeg" length="0"/>
+      <category>3d-printing</category><category>esp32-c3</category><category>hearing</category><category>open-hardware</category><category>wearable</category>
+    </item>
+    <item>
+      <title>Denyut</title>
+      <link>https://juwenlie.pages.dev/#projects</link>
+      <guid isPermaLink="false">juwenlie-project-denyut</guid>
+      <pubDate>Fri, 11 Dec 2026 14:47:03 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/denyut-card.jpg" alt="CAD renders of the Denyut band: exploded pod with shells, cell, board and sensor window, and the pod seated in its orange band cradle" width="600"></p><p>Design for a screenless health band with no membership: chips, power budget and a self-checking CAD model. Never built.</p>]]></description>
+      <jl:summary>Design for a screenless health band with no membership: chips, power budget and a self-checking CAD model. Never built.</jl:summary>
+      <enclosure url="https://juwenlie.pages.dev/assets/projects/denyut-card.jpg" type="image/jpeg" length="0"/>
+      <category>cad</category><category>health-band</category><category>open-hardware</category><category>power-budget</category><category>wearable</category>
+    </item>
     <item>
       <title>Pocket Pet</title>
       <link>https://juwenlie.pages.dev/#projects</link>
@@ -286,26 +306,6 @@
       <jl:summary>A from-scratch Rust microkernel OS you can break on purpose: crash a driver in the browser and watch it restart.</jl:summary>
       <enclosure url="https://juwenlie.pages.dev/assets/projects/inti-card.jpg" type="image/jpeg" length="0"/>
       <category>operating-system</category><category>microkernel</category><category>rust</category><category>capability-based-security</category><category>x86</category>
-    </item>
-    <item>
-      <title>Jepret</title>
-      <link>https://juwenlie.pages.dev/#projects</link>
-      <guid isPermaLink="false">juwenlie-project-jepret</guid>
-      <pubDate>Tue, 10 Nov 2026 08:59:13 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/jepret-card.jpg" alt="Jepret home page in dark mode: headline &#x27;Camera sitting idle? SD card in, stock upload files out.&#x27;, orange Choose SD card folder button, three numbered steps and an honest note" width="600"></p><p>Photos in, stock upload files out</p>]]></description>
-      <jl:summary>Photos in, stock upload files out</jl:summary>
-      <enclosure url="https://juwenlie.pages.dev/assets/projects/jepret-card.jpg" type="image/jpeg" length="0"/>
-      <category>photography</category><category>stock</category><category>offline</category><category>javascript</category>
-    </item>
-    <item>
-      <title>Ruang</title>
-      <link>https://juwenlie.pages.dev/#projects</link>
-      <guid isPermaLink="false">juwenlie-project-ruang</guid>
-      <pubDate>Tue, 10 Nov 2026 06:13:41 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/ruang-card.jpg" alt="Ruang Look step: 3D sample room with wardrobe, desk and chair, and thumbnails of the realistic, miniature, pixel, cartoon, clay and blueprint styles" width="600"></p><p>Room photo to priced 3D plan, with an architect that fixes what it flags</p>]]></description>
-      <jl:summary>Room photo to priced 3D plan, with an architect that fixes what it flags</jl:summary>
-      <enclosure url="https://juwenlie.pages.dev/assets/projects/ruang-card.jpg" type="image/jpeg" length="0"/>
-      <category>3d</category><category>architecture</category><category>cost-estimation</category><category>i18n</category><category>interior-design</category>
     </item>
   </channel>
 </rss>
