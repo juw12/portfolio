@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-12",
+  "label": "Saturday, December 12, 2026",
+  "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+  "lede": "OpenAI's new AI model and Nvidia's export compliance issues dominate today's tech news.",
+  "url": "./2026-12-12.html",
+  "stories": 17
+ },
+ {
   "date": "2026-12-11",
   "label": "Friday, December 11, 2026",
   "headline": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
