@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-13",
+  "label": "Sunday, December 13, 2026",
+  "headline": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+  "lede": "Regulators, researchers, and companies are addressing AI safety, business viability, and environmental impact.",
+  "url": "./2026-12-13.html",
+  "stories": 14
+ },
+ {
   "date": "2026-12-12",
   "label": "Saturday, December 12, 2026",
   "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
