@@ -2052,3 +2052,18 @@ body.dialog-open {
 .filter-tab[hidden] {
   display: none;
 }
+
+/* Keep the founder role together and links easy to tap on phones. */
+@media (max-width: 760px) {
+  .hero-role { text-wrap: balance; }
+  .footer-links a, .footer-top, .nav-logo, .project-more, .hero-social a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    min-width: 48px;
+  }
+  .footer-links { flex-wrap: wrap; justify-content: center; }
+  #project-search { font-size: 16px; }
+  .filter-count { font-size: 12px; }
+}
