@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-19",
+  "label": "Saturday, December 19, 2026",
+  "headline": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+  "lede": "AI models and chips dominate today's news, with new releases, collaborations, and regulatory actions shaping the landscape.",
+  "url": "./2026-12-19.html",
+  "stories": 23
+ },
+ {
   "date": "2026-12-18",
   "label": "Friday, December 18, 2026",
   "headline": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
