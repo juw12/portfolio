@@ -5,8 +5,18 @@
     <link>https://juwenlie.pages.dev/hi/</link>
     <description>New engineering tools, CAD models and side projects from Juwen Lie.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 14:47:03 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:25:44 +0000</lastBuildDate>
     <atom:link href="https://juwenlie.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Chromatica</title>
+      <link>https://juwenlie.pages.dev/#projects</link>
+      <guid isPermaLink="false">juwenlie-project-chromatica</guid>
+      <pubDate>Sun, 20 Dec 2026 05:25:44 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/chromatica-card.jpg" alt="Chromatica title screen over a slow flight above the colour-wheel island and the Prism" width="600"></p><p>A calm 3D story game: colour Lenses, companions, and an Aura card made from your choices.</p>]]></description>
+      <jl:summary>A calm 3D story game: colour Lenses, companions, and an Aura card made from your choices.</jl:summary>
+      <enclosure url="https://juwenlie.pages.dev/assets/projects/chromatica-card.jpg" type="image/jpeg" length="0"/>
+      <category>three.js</category><category>Web Audio</category><category>PWA</category><category>Game</category>
+    </item>
     <item>
       <title>Kuping</title>
       <link>https://juwenlie.pages.dev/#projects</link>
@@ -296,16 +306,6 @@
       <jl:summary>Settle who threw your Mobile Legends match.</jl:summary>
       <enclosure url="https://juwenlie.pages.dev/assets/projects/mlbb-blame-card.jpg" type="image/jpeg" length="0"/>
       <category>mobile-legends</category><category>web-app</category><category>javascript</category>
-    </item>
-    <item>
-      <title>Inti</title>
-      <link>https://juwenlie.pages.dev/#projects</link>
-      <guid isPermaLink="false">juwenlie-project-inti</guid>
-      <pubDate>Tue, 10 Nov 2026 14:08:47 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/inti-card.jpg" alt="Inti demo page in dark mode: after the crash console command the emulated screen shows the screen driver restarted and answering again, beside the serial log with the supervisor&#x27;s crash and restart lines highlighted" width="600"></p><p>A from-scratch Rust microkernel OS you can break on purpose: crash a driver in the browser and watch it restart.</p>]]></description>
-      <jl:summary>A from-scratch Rust microkernel OS you can break on purpose: crash a driver in the browser and watch it restart.</jl:summary>
-      <enclosure url="https://juwenlie.pages.dev/assets/projects/inti-card.jpg" type="image/jpeg" length="0"/>
-      <category>operating-system</category><category>microkernel</category><category>rust</category><category>capability-based-security</category><category>x86</category>
     </item>
   </channel>
 </rss>
