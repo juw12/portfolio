@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-20",
+  "label": "Sunday, December 20, 2026",
+  "headline": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+  "lede": "OpenAI's Skydive and Google's Gemini Helium lead AI advancements, while challenges in coordination and safety emerge.",
+  "url": "./2026-12-20.html",
+  "stories": 15
+ },
+ {
   "date": "2026-12-19",
   "label": "Saturday, December 19, 2026",
   "headline": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",

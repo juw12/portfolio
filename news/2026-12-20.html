@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Daily · Sunday, December 20, 2026</title>
+<meta name="description" content="OpenAI&#x27;s Skydive and Google&#x27;s Gemini Helium lead AI advancements, while challenges in coordination and safety emerge.">
+<meta property="og:title" content="AI Daily · Sunday, December 20, 2026">
+<meta property="og:description" content="OpenAI&#x27;s Skydive and Google&#x27;s Gemini Helium lead AI advancements, while challenges in coordination and safety emerge.">
+<meta name="theme-color" content="#f7f6f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://juwenlie.pages.dev/news/2026-12-20.html"><meta property="og:url" content="https://juwenlie.pages.dev/news/2026-12-20.html"><link rel="alternate" type="application/rss+xml" title="AI Daily" href="https://juwenlie.pages.dev/news/feed.xml"><meta property="og:image" content="https://juwenlie.pages.dev/assets/og-hi.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233346c4'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' fill='white' text-anchor='middle'%3EAD%3C/text%3E%3C/svg%3E">
+<script>(function(){try{var t=localStorage.getItem("mp-theme");if(!t){t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<style>
+:root{--bg:#f7f6f2;--surface:#fff;--ink:#14161a;--ink2:#474c55;--ink3:#80858e;--line:#e7e4dd;--line2:#d9d5cc;
+--accent:#3346c4;--up:#0b7a46;--down:#c32a1f;--flat:#7b818a;--chip:#f0eee8;--r:16px;
+--serif:"Charter","Bitstream Charter","Sitka Text","Iowan Old Style",Cambria,Georgia,serif;
+--sans:system-ui,-apple-system,"Segoe UI Variable Text","Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;
+--mono:ui-monospace,"Cascadia Mono","SF Mono",Consolas,monospace;color-scheme:light}
+[data-theme=dark]{--bg:#0e0f11;--surface:#16181b;--ink:#ecebe7;--ink2:#b9b7b1;--ink3:#878580;--line:#24272b;--line2:#30343a;
+--accent:#8fa0ff;--up:#3ccf8e;--down:#ff6b5e;--chip:#1d2024;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:var(--surface);padding:8px 12px;border-radius:8px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+/* bar */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1240px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:18px}
+.brand{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.mark{width:34px;height:34px;border-radius:10px;background:var(--accent);color:#fff;display:grid;place-items:center;font:700 15px var(--serif);letter-spacing:.02em}
+.wordmark{font:700 22px/1 var(--serif);letter-spacing:-.015em}
+.dateline{display:flex;flex-direction:column;line-height:1.2;font-size:12.5px;color:var(--ink3);padding-left:16px;border-left:1px solid var(--line2)}
+.dateline b{color:var(--ink2);font-weight:600}
+.search{margin-left:auto;display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 12px;min-width:260px;transition:border-color .15s}
+.search:focus-within{border-color:var(--accent)}
+.search svg{width:16px;height:16px;fill:none;stroke:var(--ink3);stroke-width:2}
+.search input{border:0;background:none;color:var(--ink);font:inherit;font-size:14px;outline:none;width:100%}
+.search kbd{font:11px var(--mono);color:var(--ink3);border:1px solid var(--line2);border-radius:5px;padding:1px 6px}
+.icon{width:38px;height:38px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink2);display:grid;place-items:center;cursor:pointer}
+.icon svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8}
+.sun{display:none}[data-theme=dark] .sun{display:block}[data-theme=dark] .moon{display:none}
+.tabs{border-top:1px solid var(--line)}
+.tabs-in{max-width:1240px;margin:0 auto;padding:0 24px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tabs-in::-webkit-scrollbar{display:none}
+.tabs a{flex-shrink:0;font-size:13.5px;font-weight:550;color:var(--ink3);padding:10px 12px;border-bottom:2px solid transparent;transition:color .15s}
+.tabs a:hover{color:var(--ink)}.tabs a.on{color:var(--ink);border-bottom-color:var(--accent)}
+.tabs a.tab-cta{color:var(--accent)}
+/* layout */
+.wrap{max-width:1240px;margin:0 auto;padding:22px 24px 40px}
+.hello{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.tagline{margin:0;font:italic 17px var(--serif);color:var(--ink2)}
+.byline{font:600 13px var(--sans);font-style:normal;color:var(--accent);margin-left:6px}
+.stats{margin:0;font-size:12.5px;color:var(--ink3)}.stats b{color:var(--ink2);font-weight:600}
+.noresults{padding:40px;text-align:center;color:var(--ink3);background:var(--surface);border:1px dashed var(--line2);border-radius:var(--r)}
+.front-grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(300px,1fr);gap:22px;align-items:start}
+/* story bits */
+.kicker{margin:0 0 6px;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12.5px;color:var(--ink3)}
+.meta .src{font-weight:650;color:var(--ink2)}.meta .dot{opacity:.6}
+.cov{display:inline-flex;align-items:center;gap:5px;font-weight:650;color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent);padding:2px 8px;border-radius:999px;font-size:11.5px}
+.cov::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.dek{margin:0 0 12px;color:var(--ink2)}
+.clamp2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.why{margin:0 0 14px;padding:12px 14px;border-radius:12px;background:var(--chip);color:var(--ink);font-size:15px}
+.why span{display:block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:3px}
+.why.small{font-size:14px;padding:10px 12px}
+.story h2 a,.story h3 a,.story h4 a{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .25s}
+.story h2 a:hover,.story h3 a:hover,.story h4 a:hover{background-size:100% 1px}
+.story.is-read h2,.story.is-read h3,.story.is-read h4{color:var(--ink3)}
+.story.is-read .meta::after{content:"Read";margin-left:4px;font-size:11px;padding:1px 7px;border:1px solid var(--line2);border-radius:999px}
+.related{margin-top:12px;font-size:13.5px}
+.related summary{cursor:pointer;color:var(--ink2);font-weight:600;list-style:none}
+.related summary::-webkit-details-marker{display:none}
+.related summary::before{content:"+ ";color:var(--accent)}.related[open] summary::before{content:"– "}
+.related ul{margin:8px 0 0;padding:0;list-style:none;border-left:2px solid var(--line2)}
+.related li a{display:block;padding:5px 12px;color:var(--ink2)}.related li a:hover{color:var(--ink)}
+.related b{color:var(--ink);font-weight:650;margin-right:4px}
+/* lead */
+.lead{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.lead-media{aspect-ratio:16/8.4;background:var(--chip);overflow:hidden}
+.lead-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.lead:hover .lead-media img{transform:scale(1.02)}
+.placeholder{display:grid;place-items:center;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 18%,var(--chip)),var(--chip))}
+.placeholder span{font:700 56px var(--serif);color:color-mix(in srgb,var(--accent) 55%,transparent)}
+.noimg{display:none}
+.lead-body{padding:22px 26px 24px}
+.lead h2{margin:0 0 10px;font:700 clamp(26px,3vw,36px)/1.14 var(--serif);letter-spacing:-.018em}
+.lead .dek{font-size:17px}
+/* brief */
+.brief{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px 22px 18px;position:sticky;top:122px}
+.brief-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.brief h2{margin:0;font:700 24px var(--serif);letter-spacing:-.01em}
+.ai-badge{font-size:11.5px;font-weight:700;color:var(--accent);background:color-mix(in srgb,var(--accent) 11%,transparent);padding:4px 10px;border-radius:999px;white-space:nowrap}
+.ai-badge.plain{color:var(--ink2);background:var(--chip)}
+.brief-lede{margin:0 0 14px;font:500 16.5px/1.45 var(--serif);color:var(--ink)}
+.brief-list{margin:0;padding:0;list-style:none;counter-reset:b}
+.brief-list li{counter-increment:b;display:grid;grid-template-columns:28px 1fr;gap:6px;padding:11px 0;border-top:1px solid var(--line)}
+.brief-list li::before{content:counter(b);font:700 15px var(--serif);color:var(--accent)}
+.brief-list p{margin:0;font-size:14.5px;line-height:1.5;color:var(--ink2)}
+.brief-src{font-size:12px;font-weight:650;color:var(--ink3);white-space:nowrap}.brief-src:hover{color:var(--accent)}
+.brief-note{margin:10px 0 0;font-size:11.5px;color:var(--ink3);line-height:1.45}
+/* cards */
+.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:22px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:0 0 18px;overflow:hidden;display:flex;flex-direction:column}
+.card>.kicker,.card>h3,.card>.dek,.card>.why,.card>.meta{margin-left:18px;margin-right:18px}
+.card>.kicker{margin-top:16px}
+.card-media{aspect-ratio:16/9;background:var(--chip);overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover}
+.card h3{margin:0 18px 8px;font:700 19px/1.25 var(--serif);letter-spacing:-.01em}
+.card>.kicker:first-child{margin-top:18px}
+.card .dek{font-size:14.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .meta{margin-top:auto}
+.more-top{margin-top:26px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:6px 22px}
+.eyebrow{margin:14px 0 2px;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3)}
+/* rows */
+.row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:start;padding:14px 0;border-top:1px solid var(--line)}
+.more-top .row:first-of-type{border-top:0}
+.row .num{font:700 15px var(--serif);color:var(--accent);padding-top:2px}
+.row h4{margin:0 0 4px;font:650 16.5px/1.3 var(--serif)}
+.row .dek{font-size:14px;margin-bottom:6px}
+.row-media{width:112px;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:var(--chip)}
+.row-media img{width:100%;height:100%;object-fit:cover}
+/* blocks */
+.block{margin-top:44px}
+.block-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;padding-bottom:12px;margin-bottom:18px;border-bottom:2px solid var(--ink)}
+.block-head h2{margin:0;font:700 26px var(--serif);letter-spacing:-.015em}
+.block-head p{margin:0;font-size:13.5px;color:var(--ink3)}
+.sgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:26px;align-items:start}
+.slist .row:first-child{border-top:0;padding-top:0}
+/* markets */
+.qgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.qcard{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px 10px}
+.qtop{display:flex;justify-content:space-between;gap:8px;font-size:12.5px}
+.qname{font-weight:650;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.qpct{font:600 12px var(--mono);white-space:nowrap}
+.qprice{font:650 21px var(--mono);letter-spacing:-.02em;margin:4px 0 2px}
+.spark{width:100%;height:28px;display:block}
+.up .qpct,.up .spark,tr.up .chg{color:var(--up)}.down .qpct,.down .spark,tr.down .chg{color:var(--down)}.flat .qpct,.flat .spark{color:var(--flat)}
+.mnotes{margin:14px 0 0;font-size:14px;color:var(--ink2)}.mnotes p{margin:4px 0}
+.watchgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:18px;margin-top:18px}
+.watch{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 18px}
+.watch h3{margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3)}
+.watch table{width:100%;border-collapse:collapse;font-size:14px}
+.watch td{padding:7px 0;border-top:1px solid var(--line);vertical-align:middle}
+.watch tr:first-child td{border-top:0}
+.watch td b{font:650 13px var(--mono);margin-right:8px}.watch td span{color:var(--ink3);font-size:12.5px}
+.watch .num{text-align:right;font:13px var(--mono);white-space:nowrap;padding-left:10px}
+.watch .chg{font-weight:650;width:72px}
+.watch .bar{width:22%;padding:0 4px 0 14px}
+.watch .bar i{display:block;height:5px;border-radius:3px;background:currentColor;opacity:.75;min-width:2px}
+tr.up .bar{color:var(--up)}tr.down .bar{color:var(--down)}tr.flat .bar{color:var(--flat)}
+.private{font-size:13px;color:var(--ink3);margin:12px 0 0}
+/* subscribe */
+.subscribe{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:10px 28px;align-items:center;padding:26px 28px;border-radius:var(--r);background:var(--ink);color:var(--bg)}
+.subscribe h2{margin:0 0 6px;font:700 24px var(--serif)}.subscribe p{margin:0;opacity:.82;font-size:15px}
+.subform{display:flex;gap:8px}
+.subform input{flex:1;min-width:0;padding:12px 14px;border-radius:12px;border:1px solid transparent;font:inherit;background:var(--bg);color:var(--ink)}
+.subform button{padding:12px 18px;border:0;border-radius:12px;background:var(--accent);color:#fff;font:650 15px var(--sans);cursor:pointer;white-space:nowrap}
+.subform button[disabled]{opacity:.6}
+.substatus{margin:8px 0 0}
+.subscribe .fine{grid-column:1/-1;font-size:12.5px;opacity:.7}.subscribe .fine a,.subscribe .soon a{text-decoration:underline}
+/* archive */
+.arch{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.arch a{display:flex;flex-direction:column;gap:2px;padding:12px 14px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.arch time{font-size:12px;font-weight:700;color:var(--accent)}.arch span{font:600 14.5px/1.35 var(--serif)}
+/* footer */
+.foot{border-top:1px solid var(--line);margin-top:40px}
+.foot-in{max-width:1240px;margin:0 auto;padding:22px 24px 40px;font-size:12.5px;color:var(--ink3)}
+.foot p{margin:4px 0}.foot b{color:var(--ink2)}
+/* search state */
+.story.hit-hide{display:none}.block.hit-hide{display:none}
+/* responsive */
+@media (max-width:1020px){.front-grid{grid-template-columns:1fr}.brief{position:static}.cards3{grid-template-columns:1fr 1fr}.cards3 .card:nth-child(3){display:none}.sgrid{grid-template-columns:1fr}.dateline{display:none}.subscribe{grid-template-columns:1fr}}
+@media (max-width:640px){.bar-in{padding:10px 16px;gap:10px}.search{min-width:0;flex:1}.search kbd{display:none}.wordmark{font-size:18px}.wrap{padding:16px 16px 32px}.tabs-in{padding:0 12px}
+.cards3{grid-template-columns:1fr}.cards3 .card:nth-child(3){display:flex}.lead-body{padding:18px}.row-media{width:84px}.hello{display:block}.stats{margin-top:4px}.subform{flex-direction:column}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.bar,.subscribe,.related,.foot{display:none}body{background:#fff}.lead,.card,.brief,.more-top,.watch,.qcard{border-color:#ccc}}
+</style>
+</head>
+<body>
+<a class="skip" href="#top">Skip to stories</a>
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">AD</span><span class="wordmark">AI Daily</span></a>
+    <div class="dateline"><b>Sunday, December 20, 2026</b><span>Ai Daily · Updated 08:25</span></div>
+    <label class="search"><span class="vh">Search stories</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search today's stories" autocomplete="off"><kbd>/</kbd>
+    </label>
+    <button class="icon" id="theme" type="button" aria-label="Toggle dark mode">
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </div>
+  <nav class="tabs" aria-label="Sections"><div class="tabs-in"><a href="#top">Top</a><a href="#brief">Brief</a><a href="#markets">AI market pulse</a><a href="#s-models">Models &amp; Labs</a><a href="#s-chips">Chips &amp; Compute</a><a href="#s-products">AI in Products</a><a href="#s-research">Research &amp; Science</a><a href="#s-business">Money &amp; Policy</a><a href="#archive">Archive</a><a href="#subscribe" class="tab-cta">Subscribe</a></div></nav>
+</header>
+
+<main class="wrap" id="top">
+  <div class="hello">
+    <p class="tagline">The AI news that matters, explained in five minutes. <a class="byline" href="https://juwenlie.pages.dev/">by Juwen Lie</a></p>
+    <p class="stats"><b>15</b> stories · <b>9</b> outlets · <b>53</b> headlines scanned · <b>2</b> multi-source</p>
+  </div>
+  <p class="noresults" id="noresults" hidden>No stories match your search.</p>
+
+  <section class="front" aria-label="Top stories">
+    <div class="front-grid">
+      
+<article class="story lead" data-text="openai launches skydive to let chatgpt control computers via live video with skydive, openai is bringing much faster computer control to the chatgpt macos and windows apps. instead of working from individual screenshots, the ai now processes a live video feed of the screen. pro users in europe, however, are... the decoder openai chatgpt ai">
+  <a class="story-link" href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/" target="_blank" rel="noopener"><div class="lead-media"><img src="https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive.png" alt="" loading="eager" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"></div></a>
+  <div class="lead-body">
+    <p class="kicker">Models &amp; Labs · OpenAI</p>
+    <h2><a class="story-link" href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/" target="_blank" rel="noopener">OpenAI launches Skydive to let ChatGPT control computers via live video</a></h2>
+    <p class="dek">With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen. Pro users in Europe, however, are...</p>
+    <p class="why"><span>Why it matters</span>Skydive enhances user interaction, potentially reshaping how AI controls devices and workflows.</p>
+    <div class="meta"><span class="src">The Decoder</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-19T14:30:32+00:00">10h ago</time><span class="dot" aria-hidden="true">·</span><span class="cov" title="Reported by 3 outlets">3 sources</span></div>
+    <details class="related"><summary>Also reported by 2 more</summary><ul><li><a href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control" target="_blank" rel="noopener"><b>The Verge</b> ChatGPT’s Skydive voice control is now on Windows</a></li><li><a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/" target="_blank" rel="noopener"><b>TechCrunch</b> OpenAI adds live video chat to ChatGPT</a></li></ul></details>
+  </div>
+</article>
+      
+<aside class="brief" id="brief" aria-labelledby="brief-title">
+  <div class="brief-head"><h2 id="brief-title">The Brief</h2><span class="ai-badge" title="Written by AI from the stories below">✦ AI summary</span></div>
+  <p class="brief-lede">OpenAI&#x27;s Skydive and Google&#x27;s Gemini Helium lead AI advancements, while challenges in coordination and safety emerge.</p>
+  <ol class="brief-list"><li><p>OpenAI launched Skydive, allowing ChatGPT to control computers via live video on macOS and Windows. <a href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/" target="_blank" rel="noopener" class="brief-src">The Decoder ↗</a></p></li><li><p>Google&#x27;s Gemini Helium AI model reduces coding costs by up to 30% for specific tasks. <a href="https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html" target="_blank" rel="noopener" class="brief-src">CNBC ↗</a></p></li><li><p>AI identified the likely artist of an 1808 sketchbook in 22 minutes using OpenAI&#x27;s GPT-6.2 Astra. <a href="https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/" target="_blank" rel="noopener" class="brief-src">Engadget ↗</a></p></li><li><p>Nvidia requires AI cloud providers to track GPU renters to prevent Chinese entities from accessing its hardware. <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays" target="_blank" rel="noopener" class="brief-src">Tom&#x27;s Hardware ↗</a></p></li><li><p>The Verge reviews AI&#x27;s progress and backlash, highlighting year-end developments and coverage challenges. <a href="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review" target="_blank" rel="noopener" class="brief-src">The Verge ↗</a></p></li></ol>
+  <p class="brief-note">Summarised by AI from 10 stories across 8 outlets. Facts come from the linked reporting; tap through before you quote.</p>
+</aside>
+    </div>
+    <div class="cards3">
+<article class="story card" data-text="multi-agent ai systems fall prey to bureaucracy and herd mentality, study shows groups of ai agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. at anthropic, thousands of claude agents exhausted a shared... the decoder anthropic claude agent">
+  <a class="story-link" href="https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/" target="_blank" rel="noopener"><div class="card-media"><img src="https://the-decoder.com/wp-content/uploads/2026/12/multi-agent_governance-scaled.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"></div></a>
+  <p class="kicker">Models &amp; Labs · Anthropic</p>
+  <h3><a class="story-link" href="https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/" target="_blank" rel="noopener">Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows</a></h3>
+  <p class="why small"><span>Why it matters</span>AI coordination issues mirror human challenges, raising concerns about system reliability and efficiency.</p>
+  <div class="meta"><span class="src">The Decoder</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-19T12:48:12+00:00">12h ago</time></div>
+</article>
+<article class="story card" data-text="the year ai got better, and the backlash got worse today, verge senior ai reporter hayden field is back for our end-of-year ai review, where we dig into your questions about ai and how we cover it. and we had a lot to cover. this was the year ai went from chatbots to agents, when the... the verge agents ai">
+  <a class="story-link" href="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review" target="_blank" rel="noopener"></a>
+  <p class="kicker">Models &amp; Labs · Agents</p>
+  <h3><a class="story-link" href="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review" target="_blank" rel="noopener">The year AI got better, and the backlash got worse</a></h3>
+  <p class="why small"><span>Why it matters</span>The review highlights AI&#x27;s impact on media, balancing innovation with public scrutiny and ethical concerns.</p>
+  <div class="meta"><span class="src">The Verge</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-20T00:06:08+00:00">1h ago</time></div>
+</article>
+<article class="story card" data-text="is anthropic restricting ai research for safety — or to ‘kneecap’ its competitors? anthropic said, &quot;we expect this approach to be unpopular.&quot; techcrunch anthropic ai">
+  <a class="story-link" href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/" target="_blank" rel="noopener"></a>
+  <p class="kicker">Models &amp; Labs · Anthropic</p>
+  <h3><a class="story-link" href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/" target="_blank" rel="noopener">Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</a></h3>
+  <p class="why small"><span>Why it matters</span>Anthropic&#x27;s research restrictions may influence AI safety practices and competitive dynamics in the field.</p>
+  <div class="meta"><span class="src">TechCrunch</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-19T20:05:57+00:00">5h ago</time></div>
+</article></div>
+    <div class="more-top"><h3 class="eyebrow">Also on the front page</h3>
+<article class="story row" data-text="how ai solved a 200-year-old art mystery in less than 30 minutes openai&#x27;s gpt-6.2 astra named the likely artist of an unsigned 1808 sketchbook in 22 minutes. engadget openai gpt ai">
+  <span class="num">05</span>
+  <div class="row-body">
+    <h4><a class="story-link" href="https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/" target="_blank" rel="noopener">How AI solved a 200-year-old art mystery in less than 30 minutes</a></h4>
+    <p class="dek clamp2">OpenAI&#x27;s GPT-6.2 Astra named the likely artist of an unsigned 1808 sketchbook in 22 minutes.</p>
+    <div class="meta"><span class="src">Engadget</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-19T22:30:00+00:00">2h ago</time></div>
+  </div>
+  
+</article>
+<article class="story row" data-text="google launches gemini helium ai model that can cut coding costs google&#x27;s gemini helium can cut the cost of some coding tasks by up to 30%, the company said. cnbc google gemini ai model">
+  <span class="num">06</span>
+  <div class="row-body">
+    <h4><a class="story-link" href="https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html" target="_blank" rel="noopener">Google launches Gemini Helium AI model that can cut coding costs</a></h4>
+    <p class="dek clamp2">Google&#x27;s Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.</p>
+    <div class="meta"><span class="src">CNBC</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-18T19:20:57+00:00">1d ago</time><span class="dot" aria-hidden="true">·</span><span class="cov" title="Reported by 2 outlets">2 sources</span></div>
+  </div>
+  
+</article>
+<article class="story row" data-text="faa whistleblower says ai rollout is leaving air traffic controllers ‘confused and frustrated’ an air traffic controller with the federal aviation administration said the “hasty integration” of an ai tool called the smart system has left his colleagues “confused and frustrated.” techcrunch ai">
+  <span class="num">07</span>
+  <div class="row-body">
+    <h4><a class="story-link" href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/" target="_blank" rel="noopener">FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</a></h4>
+    <p class="dek clamp2">An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”</p>
+    <div class="meta"><span class="src">TechCrunch</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-19T20:43:28+00:00">4h ago</time></div>
+  </div>
+  
+</article>
+<article class="story row" data-text="nvidia’s new rules force ai clouds to track who really rents their ai gpus nvidia has introduced additional compliance requirements for ai cloud service providers to prevent chinese entities from remotely accessing its advanced ai accelerators, cnbc reports . the company now wants cloud operators to verify the... tom&#x27;s hardware nvidia">
+  <span class="num">08</span>
+  <div class="row-body">
+    <h4><a class="story-link" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays" target="_blank" rel="noopener">Nvidia’s new rules force AI clouds to track who really rents their AI GPUs</a></h4>
+    <p class="dek clamp2">Nvidia has introduced additional compliance requirements for AI cloud service providers to prevent Chinese entities from remotely accessing its advanced AI accelerators, CNBC reports . The company now wants cloud operators to verify the...</p>
+    <div class="meta"><span class="src">Tom&#x27;s Hardware</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-19T15:50:00+00:00">9h ago</time></div>
+  </div>
+  
+</article></div>
+  </section>
+
+  
+<section class="block subscribe" id="subscribe" aria-labelledby="sub-title">
+  <div>
+    <h2 id="sub-title">Get AI Daily in your inbox</h2>
+    <p>One calm email every morning: the AI brief, the stories that matter and why. Free, no spam, unsubscribe anytime.</p>
+  </div>
+  <div>
+  <form class="subform" data-newsletter-form>
+    <span data-newsletter-lists hidden><input type="checkbox" name="list" value="aidaily" checked></span>
+    <label class="vh" for="sub-email">Email address</label>
+    <input id="sub-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+    <button type="submit">Subscribe free</button>
+  </form><p class="fine substatus" data-newsletter-status role="status" aria-live="polite"></p></div>
+  <p class="fine"><a href="https://juwenlie.pages.dev/news/feed.xml">RSS feed</a> · <a href="https://juwenlie.pages.dev/">More from Juwen Lie</a></p>
+</section>
+  
+<section class="block markets" id="markets" aria-labelledby="markets-title">
+  <header class="block-head"><h2 id="markets-title">AI market pulse</h2><p>Last close · 5-day trend</p></header>
+  <div class="qgrid">
+<div class="qcard up">
+  <div class="qtop"><span class="qname">Nasdaq</span><span class="qpct">▲ +5.51%</span></div>
+  <div class="qprice">24,888.18</div>
+  <svg class="spark up" viewBox="0 0 96 28" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,22.5 24.0,25.0 48.0,20.8 72.0,8.8 96.0,3.0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>
+</div>
+<div class="qcard up">
+  <div class="qtop"><span class="qname">Semiconductors (SOX)</span><span class="qpct">▲ +11.20%</span></div>
+  <div class="qprice">10,194.41</div>
+  <svg class="spark up" viewBox="0 0 96 28" preserveAspectRatio="none" aria-hidden="true"><polyline points="0.0,24.3 24.0,25.0 48.0,16.4 72.0,3.2 96.0,3.0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>
+</div></div>
+  <div class="mnotes"><p>Nasdaq +5.51%.</p></div>
+  <div class="watchgrid"><div class="watch"><h3>AI stocks · last close (not investment advice)</h3><table>
+<tr class="up">
+  <td><b>ORCL</b><span>Oracle</span></td>
+  <td class="num">120.46</td>
+  <td class="bar"><i style="width:100%"></i></td>
+  <td class="num chg">+23.96%</td>
+</tr>
+<tr class="up">
+  <td><b>AMD</b><span>AMD</span></td>
+  <td class="num">512.84</td>
+  <td class="bar"><i style="width:92%"></i></td>
+  <td class="num chg">+22.02%</td>
+</tr>
+<tr class="up">
+  <td><b>AVGO</b><span>Broadcom</span></td>
+  <td class="num">391.05</td>
+  <td class="bar"><i style="width:48%"></i></td>
+  <td class="num chg">+11.47%</td>
+</tr>
+<tr class="up">
+  <td><b>NVDA</b><span>Nvidia</span></td>
+  <td class="num">141.22</td>
+  <td class="bar"><i style="width:45%"></i></td>
+  <td class="num chg">+10.73%</td>
+</tr>
+<tr class="up">
+  <td><b>TSM</b><span>TSMC</span></td>
+  <td class="num">355.06</td>
+  <td class="bar"><i style="width:30%"></i></td>
+  <td class="num chg">+7.28%</td>
+</tr>
+<tr class="up">
+  <td><b>MU</b><span>Micron</span></td>
+  <td class="num">806.37</td>
+  <td class="bar"><i style="width:27%"></i></td>
+  <td class="num chg">+6.56%</td>
+</tr>
+<tr class="up">
+  <td><b>GOOGL</b><span>Alphabet</span></td>
+  <td class="num">282.49</td>
+  <td class="bar"><i style="width:21%"></i></td>
+  <td class="num chg">+5.07%</td>
+</tr>
+<tr class="up">
+  <td><b>AMZN</b><span>Amazon</span></td>
+  <td class="num">264.38</td>
+  <td class="bar"><i style="width:20%"></i></td>
+  <td class="num chg">+4.75%</td>
+</tr>
+<tr class="up">
+  <td><b>META</b><span>Meta</span></td>
+  <td class="num">712.46</td>
+  <td class="bar"><i style="width:15%"></i></td>
+  <td class="num chg">+3.65%</td>
+</tr>
+<tr class="up">
+  <td><b>MSFT</b><span>Microsoft</span></td>
+  <td class="num">452.15</td>
+  <td class="bar"><i style="width:12%"></i></td>
+  <td class="num chg">+2.78%</td>
+</tr></table></div></div>
+  
+</section>
+  
+<section class="block section" id="s-models" aria-labelledby="t-models">
+  <header class="block-head"><h2 id="t-models">Models &amp; Labs</h2><p>OpenAI, Anthropic, Google DeepMind, Meta and the frontier labs</p></header>
+  <div class="sgrid">
+    
+<article class="story card" data-text="openai launches skydive to let chatgpt control computers via live video with skydive, openai is bringing much faster computer control to the chatgpt macos and windows apps. instead of working from individual screenshots, the ai now processes a live video feed of the screen. pro users in europe, however, are... the decoder openai chatgpt ai">
+  <a class="story-link" href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/" target="_blank" rel="noopener"><div class="card-media"><img src="https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"></div></a>
+  <p class="kicker">Models &amp; Labs · OpenAI</p>
+  <h3><a class="story-link" href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/" target="_blank" rel="noopener">OpenAI launches Skydive to let ChatGPT control computers via live video</a></h3>
+  <p class="why small"><span>Why it matters</span>Skydive enhances user interaction, potentially reshaping how AI controls devices and workflows.</p>
+  <div class="meta"><span class="src">The Decoder</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-19T14:30:32+00:00">10h ago</time><span class="dot" aria-hidden="true">·</span><span class="cov" title="Reported by 3 outlets">3 sources</span></div>
+</article>
+    <div class="slist">
+<article class="story row" data-text="multi-agent ai systems fall prey to bureaucracy and herd mentality, study shows groups of ai agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. at anthropic, thousands of claude agents exhausted a shared... the decoder anthropic claude agent">
+  
+  <div class="row-body">
+    <h4><a class="story-link" href="https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/" target="_blank" rel="noopener">Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows</a></h4>
+    <p class="dek clamp2">Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared...</p>
+    <div class="meta"><span class="src">The Decoder</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-19T12:48:12+00:00">12h ago</time></div>
+  </div>
+  <a class="story-link" href="https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/" target="_blank" rel="noopener" tabindex="-1"><div class="row-media"><img src="https://the-decoder.com/wp-content/uploads/2026/12/multi-agent_governance-scaled.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"></div></a>
+</article>
+<article class="story row" data-text="the year ai got better, and the backlash got worse today, verge senior ai reporter hayden field is back for our end-of-year ai review, where we dig into your questions about ai and how we cover it. and we had a lot to cover. this was the year ai went from chatbots to agents, when the... the verge agents ai">
+  
+  <div class="row-body">
+    <h4><a class="story-link" href="https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review" target="_blank" rel="noopener">The year AI got better, and the backlash got worse</a></h4>
+    <p class="dek clamp2">Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the...</p>
+    <div class="meta"><span class="src">The Verge</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-20T00:06:08+00:00">1h ago</time></div>
+  </div>
+  
+</article>
+<article class="story row" data-text="is anthropic restricting ai research for safety — or to ‘kneecap’ its competitors? anthropic said, &quot;we expect this approach to be unpopular.&quot; techcrunch anthropic ai">
+  
+  <div class="row-body">
+    <h4><a class="story-link" href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/" target="_blank" rel="noopener">Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</a></h4>
+    <p class="dek clamp2">Anthropic said, &quot;We expect this approach to be unpopular.&quot;</p>
+    <div class="meta"><span class="src">TechCrunch</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-19T20:05:57+00:00">5h ago</time></div>
+  </div>
+  
+</article>
+<article class="story row" data-text="faa whistleblower says ai rollout is leaving air traffic controllers ‘confused and frustrated’ an air traffic controller with the federal aviation administration said the “hasty integration” of an ai tool called the smart system has left his colleagues “confused and frustrated.” techcrunch ai">
+  
+  <div class="row-body">
+    <h4><a class="story-link" href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/" target="_blank" rel="noopener">FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</a></h4>
+    <p class="dek clamp2">An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”</p>
+    <div class="meta"><span class="src">TechCrunch</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-19T20:43:28+00:00">4h ago</time></div>
+  </div>
+  
+</article></div>
+  </div>
+</section>
+<section class="block section" id="s-chips" aria-labelledby="t-chips">
+  <header class="block-head"><h2 id="t-chips">Chips &amp; Compute</h2><p>GPUs, semiconductors, data centers and the power behind AI</p></header>
+  <div class="sgrid">
+    
+<article class="story card" data-text="google launches gemini helium ai model that can cut coding costs google&#x27;s gemini helium can cut the cost of some coding tasks by up to 30%, the company said. cnbc google gemini ai model">
+  <a class="story-link" href="https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html" target="_blank" rel="noopener"><div class="card-media"><img src="https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"></div></a>
+  <p class="kicker">Chips &amp; Compute · Google</p>
+  <h3><a class="story-link" href="https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html" target="_blank" rel="noopener">Google launches Gemini Helium AI model that can cut coding costs</a></h3>
+  <p class="dek">Google&#x27;s Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.</p>
+  <div class="meta"><span class="src">CNBC</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-18T19:20:57+00:00">1d ago</time><span class="dot" aria-hidden="true">·</span><span class="cov" title="Reported by 2 outlets">2 sources</span></div>
+</article>
+    <div class="slist">
+<article class="story row" data-text="nvidia’s new rules force ai clouds to track who really rents their ai gpus nvidia has introduced additional compliance requirements for ai cloud service providers to prevent chinese entities from remotely accessing its advanced ai accelerators, cnbc reports . the company now wants cloud operators to verify the... tom&#x27;s hardware nvidia">
+  
+  <div class="row-body">
+    <h4><a class="story-link" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays" target="_blank" rel="noopener">Nvidia’s new rules force AI clouds to track who really rents their AI GPUs</a></h4>
+    <p class="dek clamp2">Nvidia has introduced additional compliance requirements for AI cloud service providers to prevent Chinese entities from remotely accessing its advanced AI accelerators, CNBC reports . The company now wants cloud operators to verify the...</p>
+    <div class="meta"><span class="src">Tom&#x27;s Hardware</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-19T15:50:00+00:00">9h ago</time></div>
+  </div>
+  <a class="story-link" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays" target="_blank" rel="noopener" tabindex="-1"><div class="row-media"><img src="https://cdn.mos.cms.futurecdn.net/rMEtrL4LyKa5zyZtuiwKpP-1920-80.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"></div></a>
+</article>
+<article class="story row" data-text="tesla’s r&amp;d terafab chip fab cost jumps 167% to $8 billion in under eight months tesla&#x27;s research and development semiconductor fab, which is set to become the technological foundation of musk&#x27;s ambitious terafab initiative, is taking shape in terms of size, staffing, and cost. elon musk originally expected the... tom&#x27;s hardware chip semiconductor">
+  
+  <div class="row-body">
+    <h4><a class="story-link" href="https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex" target="_blank" rel="noopener">Tesla’s R&amp;D Terafab chip fab cost jumps 167% to $8 billion in under eight months</a></h4>
+    <p class="dek clamp2">Tesla&#x27;s research and development semiconductor fab, which is set to become the technological foundation of Musk&#x27;s ambitious Terafab initiative, is taking shape in terms of size, staffing, and cost. Elon Musk originally expected the...</p>
+    <div class="meta"><span class="src">Tom&#x27;s Hardware</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-19T15:20:00+00:00">10h ago</time></div>
+  </div>
+  <a class="story-link" href="https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex" target="_blank" rel="noopener" tabindex="-1"><div class="row-media"><img src="https://cdn.mos.cms.futurecdn.net/XSmGCAUBerwsBhZgUEkxS-1920-80.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"></div></a>
+</article>
+<article class="story row" data-text="commerce blacklists megaspeed indonesia, dozens more entities after lutnick senate hearing the commerce department has faced criticism over diversion of advanced nvidia chips to china. cnbc nvidia chips">
+  
+  <div class="row-body">
+    <h4><a class="story-link" href="https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html" target="_blank" rel="noopener">Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing</a></h4>
+    <p class="dek clamp2">The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.</p>
+    <div class="meta"><span class="src">CNBC</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-18T21:38:05+00:00">1d ago</time></div>
+  </div>
+  
+</article></div>
+  </div>
+</section>
+<section class="block section" id="s-products" aria-labelledby="t-products">
+  <header class="block-head"><h2 id="t-products">AI in Products</h2><p>Copilots, assistants and AI features landing in the apps you use</p></header>
+  <div class="sgrid">
+    
+<article class="story card" data-text="how ai solved a 200-year-old art mystery in less than 30 minutes openai&#x27;s gpt-6.2 astra named the likely artist of an unsigned 1808 sketchbook in 22 minutes. engadget openai gpt ai">
+  <a class="story-link" href="https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/" target="_blank" rel="noopener"><div class="card-media"><img src="https://www.engadget.com/img/gallery/how-ai-solved-a-200-year-old-art-mystery-in-less-than-30-minutes/l-intro-1796839867.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"></div></a>
+  <p class="kicker">AI in Products · OpenAI</p>
+  <h3><a class="story-link" href="https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/" target="_blank" rel="noopener">How AI solved a 200-year-old art mystery in less than 30 minutes</a></h3>
+  <p class="dek">OpenAI&#x27;s GPT-6.2 Astra named the likely artist of an unsigned 1808 sketchbook in 22 minutes.</p>
+  <div class="meta"><span class="src">Engadget</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-19T22:30:00+00:00">2h ago</time></div>
+</article>
+    <div class="slist">
+<article class="story row" data-text="google’s 2026 year in review: research breakthroughs for the agentic era collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for gemini neon and gemma 4. google blog google gemini">
+  
+  <div class="row-body">
+    <h4><a class="story-link" href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/" target="_blank" rel="noopener">Google’s 2026 year in review: Research breakthroughs for the agentic era</a></h4>
+    <p class="dek clamp2">Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.</p>
+    <div class="meta"><span class="src">Google Blog</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-18T16:00:00+00:00">1d ago</time></div>
+  </div>
+  <a class="story-link" href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/" target="_blank" rel="noopener" tabindex="-1"><div class="row-media"><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"></div></a>
+</article></div>
+  </div>
+</section>
+<section class="block section" id="s-research" aria-labelledby="t-research">
+  <header class="block-head"><h2 id="t-research">Research &amp; Science</h2><p>Papers, benchmarks and what the science actually shows</p></header>
+  <div class="sgrid">
+    
+<article class="story card" data-text="california compels big tech to label media to reveal deepfakes generative ai has led to a global blight of deepfake media. in 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated us $1.73 billion , cybersecurity firm surfshark says. the chairman of an... ieee spectrum ai">
+  <a class="story-link" href="https://spectrum.ieee.org/california-deepfake-law" target="_blank" rel="noopener"><div class="card-media"><img src="https://spectrum.ieee.org/media-library/abstract-portrait-of-a-bespectacled-person-fragmented-by-digital-glitch-blocks.png?id=68899479&amp;width=980" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"></div></a>
+  <p class="kicker">Research &amp; Science · AI</p>
+  <h3><a class="story-link" href="https://spectrum.ieee.org/california-deepfake-law" target="_blank" rel="noopener">California Compels Big Tech to Label Media to Reveal Deepfakes</a></h3>
+  <p class="dek">Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an...</p>
+  <div class="meta"><span class="src">IEEE Spectrum</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-19T14:00:01+00:00">11h ago</time></div>
+</article>
+    <div class="slist">
+<article class="story row" data-text="inworld ai releases realtime stt-1.5: 58 ms speech-to-text at $0.10 an hour inworld ai released realtime stt-1.5, a streaming speech-to-text model for voice agents. it cuts conversational english errors 34%, adds sava turn detection, and costs $0.10 per audio hour on every plan. marktechpost agents ai model">
+  
+  <div class="row-body">
+    <h4><a class="story-link" href="https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/" target="_blank" rel="noopener">Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour</a></h4>
+    <p class="dek clamp2">Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan.</p>
+    <div class="meta"><span class="src">MarkTechPost</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-19T18:34:00+00:00">6h ago</time></div>
+  </div>
+  
+</article>
+<article class="story row" data-text="mixture of experts explained: why a 1.1t model only uses 55b parameters a complete guide to mixture of experts (moe). learn how routers, shared experts and load balancing let amazon ergo run 55b of its 1.1t parameters per token, and why memory still scales with the full model. marktechpost model">
+  
+  <div class="row-body">
+    <h4><a class="story-link" href="https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/" target="_blank" rel="noopener">Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters</a></h4>
+    <p class="dek clamp2">A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model.</p>
+    <div class="meta"><span class="src">MarkTechPost</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-19T19:11:05+00:00">6h ago</time></div>
+  </div>
+  <a class="story-link" href="https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/" target="_blank" rel="noopener" tabindex="-1"><div class="row-media"><img src="https://www.marktechpost.com/wp-content/uploads/2026/12/image-89d8fbd6.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"></div></a>
+</article></div>
+  </div>
+</section>
+<section class="block section" id="s-business" aria-labelledby="t-business">
+  <header class="block-head"><h2 id="t-business">Money &amp; Policy</h2><p>Funding, IPOs, regulation, lawsuits and the AI economy</p></header>
+  <div class="sgrid">
+    
+<article class="story card" data-text="anthropic soars 12% to close above $2 trillion market cap for the first time anthropic carried out a record ipo in november, but trading got off to a rocky start following its nasdaq debut. cnbc anthropic ipo">
+  <a class="story-link" href="https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html" target="_blank" rel="noopener"></a>
+  <p class="kicker">Money &amp; Policy · Anthropic</p>
+  <h3><a class="story-link" href="https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html" target="_blank" rel="noopener">Anthropic soars 12% to close above $2 trillion market cap for the first time</a></h3>
+  <p class="dek">Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.</p>
+  <div class="meta"><span class="src">CNBC</span><span class="dot" aria-hidden="true">·</span><time datetime="2026-12-18T22:13:40+00:00">1d ago</time></div>
+</article>
+    <div class="slist"></div>
+  </div>
+</section>
+  
+<section class="block archive" id="archive" aria-labelledby="arch-title">
+  <header class="block-head"><h2 id="arch-title">Past editions</h2><p>Every edition stays online</p></header>
+  <ol class="arch"><li><a href="./2026-12-19.html"><time>Saturday, December 19, 2026</time><span>Google launches Gemini Helium, a fast new AI model for everyday work and AI agents</span></a></li><li><a href="./2026-12-18.html"><time>Friday, December 18, 2026</time><span>Claude&#x27;s new Quick Write feature lets you dictate into almost any desktop app</span></a></li><li><a href="./2026-12-17.html"><time>Thursday, December 17, 2026</time><span>Google launches Titanium, its first dedicated frontier cyber model</span></a></li><li><a href="./2026-12-16.html"><time>Wednesday, December 16, 2026</time><span>Former Microsoft exec Joe Belfiore is back with a new AI app</span></a></li><li><a href="./2026-12-15.html"><time>Tuesday, December 15, 2026</time><span>Google Takes on Meta’s Muse With Gemini Agent</span></a></li><li><a href="./2026-12-14.html"><time>Monday, December 14, 2026</time><span>Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates</span></a></li><li><a href="./2026-12-13.html"><time>Sunday, December 13, 2026</time><span>Britain&#x27;s AI safety watchdog laid out its first playbook for frontier models</span></a></li><li><a href="./2026-12-12.html"><time>Saturday, December 12, 2026</time><span>OpenAI says GPT-6.3 Astra now natively understands video and audio</span></a></li><li><a href="./2026-12-11.html"><time>Friday, December 11, 2026</time><span>The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude</span></a></li><li><a href="./2026-12-10.html"><time>Thursday, December 10, 2026</time><span>As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger</span></a></li><li><a href="./2026-12-09.html"><time>Wednesday, December 9, 2026</time><span>Anthropic blocks Claude from cybersecurity research that could crack encryption</span></a></li><li><a href="./2026-12-08.html"><time>Tuesday, December 8, 2026</time><span>Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</span></a></li><li><a href="./2026-12-07.html"><time>Monday, December 7, 2026</time><span>OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks</span></a></li><li><a href="./2026-12-06.html"><time>Sunday, December 6, 2026</time><span>OpenAI and Anthropic found ‘weaknesses’ in internet cryptography</span></a></li></ol>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <p><b>AI Daily</b> · Sunday, December 20, 2026 · generated 2026-12-20 08:25</p>
+    <p class="srcs">Sources: CNBC, Engadget, Google Blog, IEEE Spectrum, MarkTechPost, TechCrunch, The Decoder, The Verge, Tom&#x27;s Hardware. Headlines and summaries belong to their publishers; every story links to the original.</p>
+  </div>
+</footer>
+
+<script src="../assets/subscribe.js" defer></script><script>window.MP={"refresh": 0};
+(function(){
+var d=document,root=d.documentElement;
+var tb=d.getElementById("theme");
+if(tb){tb.addEventListener("click",function(){var n=root.getAttribute("data-theme")==="dark"?"light":"dark";root.setAttribute("data-theme",n);try{localStorage.setItem("mp-theme",n);}catch(e){}});}
+// read tracking
+var KEY="mp-read",read={};
+try{(JSON.parse(localStorage.getItem(KEY)||"[]")).forEach(function(u){read[u]=1;});}catch(e){}
+function mark(){d.querySelectorAll(".story").forEach(function(s){var a=s.querySelector("a.story-link");if(a&&read[a.href]){s.classList.add("is-read");}});}
+mark();
+d.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a.story-link");if(!a)return;read[a.href]=1;var list=Object.keys(read).slice(-600);try{localStorage.setItem(KEY,JSON.stringify(list));}catch(e){}setTimeout(mark,300);});
+// search
+var q=d.getElementById("q"),none=d.getElementById("noresults");
+function filter(){var term=(q.value||"").trim().toLowerCase(),shown=0;
+d.querySelectorAll(".story").forEach(function(s){var ok=!term||(s.getAttribute("data-text")||"").indexOf(term)>-1;s.classList.toggle("hit-hide",!ok);if(ok)shown++;});
+d.querySelectorAll(".block.section,.more-top").forEach(function(b){b.classList.toggle("hit-hide",!!term&&!b.querySelector(".story:not(.hit-hide)"));});
+d.querySelectorAll(".brief,.markets,.subscribe,.archive").forEach(function(b){b.classList.toggle("hit-hide",!!term);});
+if(none)none.hidden=!(term&&shown===0);}
+if(q){q.addEventListener("input",filter);d.addEventListener("keydown",function(e){if(e.key==="/"&&d.activeElement!==q){e.preventDefault();q.focus();}else if(e.key==="Escape"&&d.activeElement===q){q.value="";filter();q.blur();}});}
+// scroll spy
+var tabs=[].slice.call(d.querySelectorAll(".tabs a[href^='#']"));
+if("IntersectionObserver" in window){var byId={};tabs.forEach(function(t){byId[t.getAttribute("href").slice(1)]=t;});
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting&&byId[en.target.id]){tabs.forEach(function(t){t.classList.remove("on");});byId[en.target.id].classList.add("on");byId[en.target.id].scrollIntoView({block:"nearest",inline:"center"});}});},{rootMargin:"-130px 0px -60% 0px"});
+Object.keys(byId).forEach(function(id){var el=d.getElementById(id);if(el)io.observe(el);});}
+// gentle auto refresh that keeps your place
+var mins=(window.MP&&window.MP.refresh)||0;
+if(mins>0&&location.protocol==="file:"){try{var y=sessionStorage.getItem("mp_scroll");if(y!==null){window.scrollTo(0,parseInt(y,10)||0);}
+addEventListener("scroll",function(){sessionStorage.setItem("mp_scroll",String(scrollY));},{passive:true});}catch(e){}
+setTimeout(function(){if(!q||!q.value){location.reload();}},mins*60000);}
+})();
+</script>
+</body>
+</html>
