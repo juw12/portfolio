@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-21",
+  "label": "Monday, December 21, 2026",
+  "headline": "Maybe your AI setup doesn't need a whole team of agents after all",
+  "lede": "AI models are advancing rapidly, with new chips and regulations shaping the industry's future.",
+  "url": "./2026-12-21.html",
+  "stories": 14
+ },
+ {
   "date": "2026-12-20",
   "label": "Sunday, December 20, 2026",
   "headline": "OpenAI launches Skydive to let ChatGPT control computers via live video",
