@@ -7,7 +7,7 @@ Run it:
         blender -b --python cozy_fishing_scene.py
 
 Outputs (OUTPUT_DIR):
-  cozy_fishing.blend   - the scene
+  cozy_fishing.blend   - the scene, with a seamless six-second camera and boat loop
   cozy_fishing.fbx     - meshes + marker empties, ready to drag into Unity
   preview.png          - only when run headless (-b)
 
@@ -28,6 +28,8 @@ from mathutils import Matrix, Vector, noise
 OUTPUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "exports")
 SEED = 7
 
+LOOP_FPS = 24
+LOOP_SECONDS = 6         # play the timeline for the seamless harbour shot
 ISLAND_RADIUS = 14.0      # m, rough island radius before noise
 WATER_LEVEL = 0.0
 SEABED_DEPTH = -2.6
@@ -141,7 +143,7 @@ def make_palette():
         "grass": make_material("Grass", "#7FB069", 0.9),
         "sand": make_material("Sand", "#E8D3A2", 0.95),
         "seabed": make_material("Seabed", "#5E8F86", 1.0),
-        "water": make_material("Water", "#4FB3BF", 0.05, alpha=0.72),
+        "water": make_material("Water", "#45B9BD", 0.245, alpha=0.81),
         "wood": make_material("Wood", "#A9744F", 0.8),
         "wood_dark": make_material("WoodDark", "#6B4632", 0.8),
         "wall": make_material("CabinWall", "#F3E3C3", 0.85),
@@ -766,7 +768,7 @@ def build_sky(scene):
     middle = ramp.color_ramp.elements.new(0.3)
     middle.color = (*hex_color("#F5C4C0"), 1.0)                         # pink band
     background = tree.nodes.new("ShaderNodeBackground")
-    background.inputs["Strength"].default_value = 0.8
+    background.inputs["Strength"].default_value = 1.03
     output = tree.nodes.new("ShaderNodeOutputWorld")
     tree.links.new(coords.outputs["Generated"], separate.inputs[0])
     tree.links.new(separate.outputs["Z"], remap.inputs["Value"])
@@ -779,18 +781,18 @@ def build_sun(collection):
     sun_data = bpy.data.lights.new("GoldenHourSun", "SUN")
     sun_data.energy = 3.2
     sun_data.color = hex_color("#FFC68C")
-    sun_data.angle = math.radians(4.0)
+    sun_data.angle = math.radians(7.0)
     sun = bpy.data.objects.new("GoldenHourSun", sun_data)
-    sun.rotation_euler = (math.radians(72.0), 0.0, math.radians(-110.0))  # ~18 deg above horizon
+    sun.rotation_euler = (math.radians(58.0), 0.0, math.radians(31.0))  # warm side light from the dock
     collection.objects.link(sun)
 
 
 def build_camera(scene, collection, focus_point):
     camera_data = bpy.data.cameras.new("CozyCam")
-    camera_data.lens = 45.0
+    camera_data.lens = 35.0
     camera = bpy.data.objects.new("CozyCam", camera_data)
     camera.location = (36.0, -30.0, 17.0)
-    target = Vector((3.0, -1.0, 0.5))
+    target = Vector((5.9, -1.3, 0.5))
     camera.rotation_euler = (target - camera.location).to_track_quat("-Z", "Y").to_euler()
     camera_data.dof.use_dof = True
     camera_data.dof.focus_distance = (focus_point - camera.location).length
@@ -802,16 +804,33 @@ def build_camera(scene, collection, focus_point):
 def add_glare_compositor(scene):
     """EEVEE Next (4.2+) has no bloom toggle; use a Fog Glow glare node instead."""
     try:
-        scene.use_nodes = True
-        tree = scene.node_tree
-        if tree is None:
-            return
+        if hasattr(scene, "compositing_node_group"):
+            # Blender 5 stores the compositor as an explicit group with an image socket.
+            tree = bpy.data.node_groups.new("Harbour glow", "CompositorNodeTree")
+            scene.compositing_node_group = tree
+            tree.interface.new_socket(name="Image", in_out="OUTPUT", socket_type="NodeSocketColor")
+            composite = tree.nodes.new("NodeGroupOutput")
+        else:
+            scene.use_nodes = True
+            tree = scene.node_tree
+            if tree is None:
+                return
+            composite = tree.nodes.get("Composite") or tree.nodes.new("CompositorNodeComposite")
         render_layers = tree.nodes.get("Render Layers") or tree.nodes.new("CompositorNodeRLayers")
-        composite = tree.nodes.get("Composite") or tree.nodes.new("CompositorNodeComposite")
         glare = tree.nodes.new("CompositorNodeGlare")
         try_set(glare, "glare_type", "FOG_GLOW")
+        if "Type" in glare.inputs:
+            try_set(glare.inputs["Type"], "default_value", "Fog Glow")
         try_set(glare, "quality", "HIGH")
-        try_set(glare, "threshold", 0.9)
+        if "Threshold" in glare.inputs:
+            glare.inputs["Threshold"].default_value = 1.6
+        else:
+            try_set(glare, "threshold", 1.6)
+        if "Strength" in glare.inputs:
+            glare.inputs["Strength"].default_value = 0.21
+        render_layers.location = (-320, 0)
+        glare.location = (0, 0)
+        composite.location = (290, 0)
         tree.links.new(render_layers.outputs["Image"], glare.inputs["Image"])
         tree.links.new(glare.outputs["Image"], composite.inputs["Image"])
     except Exception as error:  # compositor API changed in 5.x - glow is optional
@@ -827,7 +846,7 @@ def configure_render(scene):
             continue
     scene.render.resolution_x = 1920
     scene.render.resolution_y = 1080
-    eevee = scene.eevee
+    eevee = getattr(scene, "eevee", None)
     try_set(eevee, "taa_render_samples", 64)
     try_set(eevee, "use_gtao", True)
     try_set(eevee, "use_soft_shadows", True)
@@ -849,7 +868,50 @@ def configure_render(scene):
 # ----------------------------------------------------------------------------
 # Main
 # ----------------------------------------------------------------------------
-def main():
+def build_harbour_loop(scene, focus_point):
+    """Animated editorial view. Static meshes and Unity markers retain their first-frame poses."""
+    camera = scene.camera
+    boat = scene.objects["Rowboat"]
+    fireflies = scene.objects["Fireflies"]
+    camera_start = camera.location.copy()
+    boat_start = boat.location.copy()
+    roll = boat.rotation_euler.x
+    scene.render.fps = LOOP_FPS
+    length = round(LOOP_SECONDS * LOOP_FPS)
+    scene.frame_start = 1
+    scene.frame_end = length
+    scene.timeline_markers.new("01 | Arrive", frame=1)
+    scene.timeline_markers.new("02 | Dock", frame=1 + length // 2)
+    target = Vector((5.9, -1.3, 0.5))
+    camera.data.dof.aperture_fstop = 0.88
+
+    # The key just beyond the render range closes the loop without a repeated frame.
+    for step in range(17):
+        frame = 1 + round(length * step / 16)
+        phase = math.tau * step / 16.0
+        swell = math.sin(phase * 2)
+        push = (1.0 - math.cos(phase)) * 0.5
+        arc = Matrix.Rotation(math.radians(6.0) * math.sin(phase), 3, 'Z')
+        camera.location = target + (arc @ (camera_start - target)) * (1.0 - 0.15 * push)
+        camera.location.z -= push * 1.45
+        aim = target.lerp(focus_point, 0.28 * push)
+        camera.rotation_euler = (aim - camera.location).to_track_quat('-Z', 'Y').to_euler()
+        camera.keyframe_insert(data_path="location", frame=frame)
+        camera.keyframe_insert(data_path="rotation_euler", frame=frame)
+        camera.data.dof.focus_distance = (focus_point - camera.location).length
+        camera.data.keyframe_insert(data_path="dof.focus_distance", frame=frame)
+        boat.location.z = boat_start.z + 0.075 * swell
+        boat.rotation_euler.x = roll + math.radians(2.4) * math.sin(phase * 3)
+        boat.keyframe_insert(data_path="location", index=2, frame=frame)
+        boat.keyframe_insert(data_path="rotation_euler", index=0, frame=frame)
+        fireflies.location = (0.27 * math.sin(phase), -0.23 * push, 0.22 * swell)
+        fireflies.keyframe_insert(data_path="location", frame=frame)
+    scene.frame_set(1)
+
+
+def main(output_dir=OUTPUT_DIR, render_preview=True, export_fbx=True):
+    if not bpy.app.background and (bpy.data.filepath or bpy.data.is_dirty):
+        raise RuntimeError("Start from a fresh, empty file. The island generator replaces the scene.")
     random.seed(SEED)
     clear_scene()
     scene = bpy.context.scene
@@ -1015,29 +1077,33 @@ def main():
     build_sky(scene)
     build_camera(scene, light_collection, Vector((dock_end - 1.0, DOCK_Y, DOCK_HEIGHT)))
     configure_render(scene)
+    build_harbour_loop(scene, Vector((dock_end - 1.0, DOCK_Y, DOCK_HEIGHT)))
+    scene.render.filepath = "//harbour/scene-"
 
     # save + export
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
-    blend_path = os.path.join(OUTPUT_DIR, "cozy_fishing.blend")
-    fbx_path = os.path.join(OUTPUT_DIR, "cozy_fishing.fbx")
+    os.makedirs(output_dir, exist_ok=True)
+    blend_path = os.path.join(output_dir, "cozy_fishing.blend")
+    fbx_path = os.path.join(output_dir, "cozy_fishing.fbx")
     bpy.ops.wm.save_as_mainfile(filepath=blend_path)
-    bpy.ops.export_scene.fbx(
-        filepath=fbx_path,
-        use_selection=False,
-        object_types={"MESH", "EMPTY", "OTHER"},
-        apply_unit_scale=True,
-        apply_scale_options="FBX_SCALE_ALL",
-        bake_space_transform=True,
-        use_mesh_modifiers=True,
-        mesh_smooth_type="FACE",
-        axis_forward="-Z",
-        axis_up="Y",
-    )
+    if export_fbx:
+        bpy.ops.export_scene.fbx(
+            filepath=fbx_path,
+            use_selection=False,
+            bake_anim=False,
+            object_types={"MESH", "EMPTY", "OTHER"},
+            apply_unit_scale=True,
+            apply_scale_options="FBX_SCALE_ALL",
+            bake_space_transform=True,
+            use_mesh_modifiers=True,
+            mesh_smooth_type="FACE",
+            axis_forward="-Z",
+            axis_up="Y",
+        )
+        print(f"[cozy] exported {fbx_path}")
     print(f"[cozy] saved {blend_path}")
-    print(f"[cozy] exported {fbx_path}")
 
-    if bpy.app.background:
-        scene.render.filepath = os.path.join(OUTPUT_DIR, "preview.png")
+    if bpy.app.background and render_preview:
+        scene.render.filepath = os.path.join(output_dir, "preview.png")
         bpy.ops.render.render(write_still=True)
         print(f"[cozy] rendered {scene.render.filepath}")
 

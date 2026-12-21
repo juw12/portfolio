@@ -1,0 +1,25 @@
+name: Blender asset check
+on:
+  pull_request:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check Blender sources and exports
+        shell: bash
+        working-directory: ${{ github.workspace }}
+        run: |
+          if command -v python3 >/dev/null 2>&1; then
+            python3 -I -B tools/blender_gate.py
+          else
+            python -I -B tools/blender_gate.py
+          fi
