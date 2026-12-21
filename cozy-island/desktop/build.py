@@ -173,6 +173,12 @@ def package_macos():
 
 
 def main():
+    # Blender evidence must be current before packaging any 3D content.
+    from pathlib import Path as _ProjectPath
+    from runpy import run_path as _load_check
+    _project = _ProjectPath(__file__).resolve().parents[2]
+    _load_check(str(_project / "tools" / "blender_gate.py"))["verify"](_project)
+
     parser = argparse.ArgumentParser(description="Build the CozyIsland desktop app for this system")
     parser.add_argument("--require-installer", action="store_true",
                         help="Windows: fail if Inno Setup is missing instead of building only the portable zip")

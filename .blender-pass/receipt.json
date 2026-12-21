@@ -1,0 +1,42 @@
+{
+  "blender": "5.3.1",
+  "inputs": {
+    ".blender-pass/manifest.json": "d538f8d1042733561769b33cb54168589568c740cae5418e7bfd043c59e5c0ef",
+    ".blender-pass/source/Cozy-Fishing.blend": "b0c1d42cd3e82a6dc3ed89fbd6a58c09bf6007c402e7dcc8b5d36157837b08e8",
+    "cozy-island/source/app/src/activities.js": "4c86380870c636d24ef8e64cf0e730f42f2900888668abc6b26fa4edfade2119",
+    "cozy-island/source/app/src/main.js": "90a6afdc462299930aaec2093cdc118a5829d7652ff34d2647b3aa1620f67173",
+    "cozy-island/source/app/src/online.js": "180db73889085efee14572b9aa25bc2104aebf7f452693c59d2d8dd5d48c117b",
+    "cozy-island/source/app/src/world.js": "3fdcea83464eab1849d10cc896b3ea6cc11ce558807facafc8493fe2ce10a651",
+    "cozy-island/source/blender/cozy_fishing_scene.py": "1b46e6890134d56062780ecd0f8b291623a32e5c6f83908d812a2e2e6099dc92",
+    "townsquare-3d/avatar.js": "49943dba5bece87af547dbb531272cdbf19e5f2f24a6e34fd532e20b1cea637e",
+    "townsquare-3d/buildables.js": "da6e61822144617d8ad8bc9f4742f144c7e05291e54fa351be05378187b9cc6d",
+    "townsquare-3d/instancing.js": "281acb80c5735d0cf0b9a35eb4cf0bf7266273a6fc23bffbe748a53fdd6faa1a",
+    "townsquare-3d/main.js": "17d80f38b58acee56a54b7cdd750b86cb1c7d0b6251dbef05a4fba1c2393c6a1",
+    "townsquare-3d/models/character.glb": "7379070b209ed09d9623525bea0b2daa075dd320d535cd181bf57f166bfa615f",
+    "townsquare-3d/models/props.glb": "83696d8a75493008416ccbbb3997806dd532e2b33b90ec9ccac497d51b617287",
+    "townsquare-3d/scenery.js": "303c95af50867f4d6024e0cc649df262358e36e5f2fbd3ad1ffeaa7814a647e8"
+  },
+  "opened": {
+    ".blender-pass/source/Cozy-Fishing.blend": {
+      "animation": {
+        "end": 144,
+        "fps": 24.0,
+        "start": 1
+      },
+      "mesh_objects": 35,
+      "triangles": 25580,
+      "vertices": 14113
+    },
+    "townsquare-3d/models/character.glb": {
+      "mesh_objects": 2,
+      "triangles": 7744,
+      "vertices": 4198
+    },
+    "townsquare-3d/models/props.glb": {
+      "mesh_objects": 6,
+      "triangles": 7076,
+      "vertices": 9304
+    }
+  },
+  "schema": 1
+}

@@ -1,0 +1,37 @@
+{
+  "imports": [
+    {
+      "file": "townsquare-3d/models/character.glb",
+      "role": "existing upstream reference"
+    },
+    {
+      "file": "townsquare-3d/models/props.glb",
+      "role": "existing upstream reference"
+    }
+  ],
+  "scenes": [
+    {
+      "animation": {
+        "end": 144,
+        "fps": 24,
+        "start": 1
+      },
+      "products": [
+        "cozy-island/source/blender/cozy_fishing_scene.py"
+      ],
+      "source": ".blender-pass/source/Cozy-Fishing.blend"
+    }
+  ],
+  "version": 1,
+  "watch": [
+    "cozy-island/source/app/src/activities.js",
+    "cozy-island/source/app/src/main.js",
+    "cozy-island/source/app/src/online.js",
+    "cozy-island/source/app/src/world.js",
+    "townsquare-3d/avatar.js",
+    "townsquare-3d/buildables.js",
+    "townsquare-3d/instancing.js",
+    "townsquare-3d/main.js",
+    "townsquare-3d/scenery.js"
+  ]
+}

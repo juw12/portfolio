@@ -27,6 +27,12 @@ def run(*command):
 
 
 def main():
+    # Blender evidence must be current before packaging any 3D content.
+    from pathlib import Path as _ProjectPath
+    from runpy import run_path as _load_check
+    _project = _ProjectPath(__file__).resolve().parents[2]
+    _load_check(str(_project / "tools" / "blender_gate.py"))["verify"](_project)
+
     parser = argparse.ArgumentParser()
     parser.add_argument("--keystore")
     parser.add_argument("--password-file")

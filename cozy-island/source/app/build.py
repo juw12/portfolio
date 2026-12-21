@@ -18,6 +18,12 @@ def inline_scripts(html: str) -> str:
 
 
 def main() -> None:
+    # Blender evidence must be current before packaging any 3D content.
+    from pathlib import Path as _ProjectPath
+    from runpy import run_path as _load_check
+    _project = _ProjectPath(__file__).resolve().parents[3]
+    _load_check(str(_project / "tools" / "blender_gate.py"))["verify"](_project)
+
     html = SOURCE_HTML.read_text(encoding="utf-8")
     bundled = inline_scripts(html)
     OUTPUT_HTML.write_text(bundled, encoding="utf-8")
