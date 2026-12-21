@@ -43,12 +43,27 @@ def inside(root, name):
     return file
 
 
+def line_text(path, data):
+    """Normalize portable text exports, never binary vertex records or STEP archives."""
+    suffix = path.suffix.lower()
+    if suffix in TEXT:
+        return True
+    if suffix not in {'.step', '.stp', '.iges', '.igs', '.stl'} or b'\0' in data:
+        return False
+    if suffix != '.stl':
+        return not data.startswith(b'PK\x03\x04')
+    if len(data) >= 84 and len(data) == 84 + 50 * int.from_bytes(data[80:84], 'little'):
+        return False  # STL headers can start with the text 'solid' even in a binary file.
+    lines = data.strip().lower()
+    return lines.startswith(b'solid') and b'facet normal' in lines and b'endsolid' in lines
+
+
 def digest(file):
     content = file.read_bytes()
     require(len(content) > 0, 'Empty file: ' + file.name)
     require(not content.startswith(b'version https://git-lfs.github.com/spec/v1'),
             'Fetch actual LFS data: ' + file.name)
-    if file.suffix.lower() in TEXT:
+    if line_text(file, content):
         content = content.replace(b'\r\n', b'\n')
     return hashlib.sha256(content).hexdigest()
 
