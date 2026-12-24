@@ -5,8 +5,18 @@
     <link>https://juwenlie.pages.dev/hi/</link>
     <description>New engineering tools, CAD models and side projects from Juwen Lie.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:25:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:47:00 +0000</lastBuildDate>
     <atom:link href="https://juwenlie.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Zigkite</title>
+      <link>https://juwenlie.pages.dev/#projects</link>
+      <guid isPermaLink="false">juwenlie-project-zigkite</guid>
+      <pubDate>Wed, 23 Dec 2026 03:47:00 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/zigkite-card.jpg" alt="Zigkite comparing two made-up print quotes for 200 copies: Studio Paper needs 310 dollars less cash than North Press" width="600"></p><p>Compare two printers&#x27; quotes, see which one needs less cash, and keep the decision for the reorder.</p>]]></description>
+      <jl:summary>Compare two printers&#x27; quotes, see which one needs less cash, and keep the decision for the reorder.</jl:summary>
+      <enclosure url="https://juwenlie.pages.dev/assets/projects/zigkite-card.jpg" type="image/jpeg" length="0"/>
+      <category>Product</category><category>Print orders</category><category>Quotes</category><category>No sign-in</category>
+    </item>
     <item>
       <title>Chromatica</title>
       <link>https://juwenlie.pages.dev/#projects</link>
@@ -296,16 +306,6 @@
       <jl:summary>Windows tray guard that keeps background jobs at lower priority, moves them to fewer cores with one click, and restarts Vector after a crash or freeze.</jl:summary>
       <enclosure url="https://juwenlie.pages.dev/assets/projects/cpu-eco-toggle-card.jpg" type="image/jpeg" length="0"/>
       <category>cpu</category><category>performance</category><category>powershell</category><category>productivity</category><category>system-tray</category>
-    </item>
-    <item>
-      <title>Kilat</title>
-      <link>https://juwenlie.pages.dev/#projects</link>
-      <guid isPermaLink="false">juwenlie-project-kilat</guid>
-      <pubDate>Wed, 11 Nov 2026 14:40:10 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/kilat-card.jpg" alt="Kilat playground in dark mode: the Hello, units example divides 1200 N by 58 mm^2 and the result pane shows stress = 20.7 MPa, with Run, Check, Stop and Copy link buttons above the editor" width="600"></p><p>A small programming language for engineering calculations: units and types are checked before a program runs.</p>]]></description>
-      <jl:summary>A small programming language for engineering calculations: units and types are checked before a program runs.</jl:summary>
-      <enclosure url="https://juwenlie.pages.dev/assets/projects/kilat-card.jpg" type="image/jpeg" length="0"/>
-      <category>interpreter</category><category>playground</category><category>programming-language</category><category>rust</category><category>sandbox</category>
     </item>
   </channel>
 </rss>
