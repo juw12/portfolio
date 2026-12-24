@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-24",
+  "label": "Thursday, December 24, 2026",
+  "headline": "Inside Anthropic, AI agents run the show and humans try to catch up",
+  "lede": "AI agents are reshaping work and tech, with major implications for oversight, competition, and innovation.",
+  "url": "./2026-12-24.html",
+  "stories": 14
+ },
+ {
   "date": "2026-12-23",
   "label": "Wednesday, December 23, 2026",
   "headline": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
