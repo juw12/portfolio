@@ -18,27 +18,27 @@
       <category>three.js</category><category>Web Audio</category><category>PWA</category><category>Game</category>
     </item>
     <item>
-      <title>Kuping</title>
+      <title>Earshot</title>
       <link>https://juwenlie.pages.dev/#projects</link>
       <guid isPermaLink="false">juwenlie-project-kuping</guid>
       <pubDate>Fri, 11 Dec 2026 14:47:03 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/kuping-card.jpg" alt="CAD views of the Kuping tag: front with screen window and level bars, the closed shell, and the open shell with its parts" width="600"></p><p>Open design for a clip-on tag that shows how loud it is and how much of your week&#x27;s safe sound is used. Never built.</p>]]></description>
+      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/earshot-card.jpg" alt="CAD views of the Earshot tag: front with screen window and level bars, the closed shell, and the open shell with its parts" width="600"></p><p>Open design for a clip-on tag that shows how loud it is and how much of your week&#x27;s safe sound is used. Never built.</p>]]></description>
       <jl:summary>Open design for a clip-on tag that shows how loud it is and how much of your week&#x27;s safe sound is used. Never built.</jl:summary>
-      <enclosure url="https://juwenlie.pages.dev/assets/projects/kuping-card.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://juwenlie.pages.dev/assets/projects/earshot-card.jpg" type="image/jpeg" length="0"/>
       <category>3d-printing</category><category>esp32-c3</category><category>hearing</category><category>open-hardware</category><category>wearable</category>
     </item>
     <item>
-      <title>Denyut</title>
+      <title>Thrum</title>
       <link>https://juwenlie.pages.dev/#projects</link>
       <guid isPermaLink="false">juwenlie-project-denyut</guid>
       <pubDate>Fri, 11 Dec 2026 14:47:03 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/denyut-card.jpg" alt="CAD renders of the Denyut band: exploded pod with shells, cell, board and sensor window, and the pod seated in its orange band cradle" width="600"></p><p>Design for a screenless health band with no membership: chips, power budget and a self-checking CAD model. Never built.</p>]]></description>
+      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/thrum-card.jpg" alt="CAD renders of the Thrum band: exploded pod with shells, cell, board and sensor window, and the pod seated in its orange band cradle" width="600"></p><p>Design for a screenless health band with no membership: chips, power budget and a self-checking CAD model. Never built.</p>]]></description>
       <jl:summary>Design for a screenless health band with no membership: chips, power budget and a self-checking CAD model. Never built.</jl:summary>
-      <enclosure url="https://juwenlie.pages.dev/assets/projects/denyut-card.jpg" type="image/jpeg" length="0"/>
+      <enclosure url="https://juwenlie.pages.dev/assets/projects/thrum-card.jpg" type="image/jpeg" length="0"/>
       <category>cad</category><category>health-band</category><category>open-hardware</category><category>power-budget</category><category>wearable</category>
     </item>
     <item>
-      <title>Pocket Pet</title>
+      <title>Clink</title>
       <link>https://juwenlie.pages.dev/#projects</link>
       <guid isPermaLink="false">juwenlie-project-pocket-pet</guid>
       <pubDate>Thu, 10 Dec 2026 02:39:42 +0000</pubDate>
