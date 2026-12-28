@@ -5,8 +5,18 @@
     <link>https://juwenlie.pages.dev/hi/</link>
     <description>New engineering tools, CAD models and side projects from Juwen Lie.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:47:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:03:59 +0000</lastBuildDate>
     <atom:link href="https://juwenlie.pages.dev/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Wobblepass</title>
+      <link>https://juwenlie.pages.dev/#projects</link>
+      <guid isPermaLink="false">juwenlie-project-wobblepass</guid>
+      <pubDate>Mon, 28 Dec 2026 12:03:59 +0000</pubDate>
+      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/wobblepass-card.jpg" alt="Wobblepass: a tower of nine objects with a rubber duck on top, and a card that says Your turn" width="600"></p><p>A tower you pass around a group chat; whoever knocks it over loses.</p>]]></description>
+      <jl:summary>A tower you pass around a group chat; whoever knocks it over loses.</jl:summary>
+      <enclosure url="https://juwenlie.pages.dev/assets/projects/wobblepass-card.jpg" type="image/jpeg" length="0"/>
+      <category>browser-game</category><category>party-game</category><category>physics</category><category>PWA</category>
+    </item>
     <item>
       <title>Zigkite</title>
       <link>https://juwenlie.pages.dev/#projects</link>
@@ -296,16 +306,6 @@
       <jl:summary>Finds the tolerance chain in a STEP assembly and gives worst case, RSS and Cpk in Excel.</jl:summary>
       <enclosure url="https://juwenlie.pages.dev/assets/projects/tolstack-card.jpg" type="image/jpeg" length="0"/>
       <category>Python</category><category>STEP</category><category>Excel</category><category>Tolerance analysis</category>
-    </item>
-    <item>
-      <title>CPU Eco Toggle</title>
-      <link>https://juwenlie.pages.dev/#projects</link>
-      <guid isPermaLink="false">juwenlie-project-cpu-eco-toggle</guid>
-      <pubDate>Thu, 12 Nov 2026 08:10:36 +0000</pubDate>
-      <description><![CDATA[<p><img src="https://juwenlie.pages.dev/assets/projects/cpu-eco-toggle-card.jpg" alt="CPU Eco Toggle landing page: condensed headline &#x27;One click gives a pinned CPU room to breathe&#x27; beside a green on/off toggle with a power symbol" width="600"></p><p>Windows tray guard that keeps background jobs at lower priority, moves them to fewer cores with one click, and restarts Vector after a crash or freeze.</p>]]></description>
-      <jl:summary>Windows tray guard that keeps background jobs at lower priority, moves them to fewer cores with one click, and restarts Vector after a crash or freeze.</jl:summary>
-      <enclosure url="https://juwenlie.pages.dev/assets/projects/cpu-eco-toggle-card.jpg" type="image/jpeg" length="0"/>
-      <category>cpu</category><category>performance</category><category>powershell</category><category>productivity</category><category>system-tray</category>
     </item>
   </channel>
 </rss>

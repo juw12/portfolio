@@ -330,5 +330,9 @@
   "watt-reserve": {
     "announced_at": "2026-11-05T13:30:52+00:00",
     "issue": "https://github.com/juw12/portfolio/issues/15"
+  },
+  "wobblepass": {
+    "announced_at": "2026-12-28T12:04:00+00:00",
+    "issue": "https://github.com/juw12/portfolio/issues/113"
   }
 }
