@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-29",
+  "label": "Tuesday, December 29, 2026",
+  "headline": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+  "lede": "AI security, chip regulations, and data privacy dominate today's tech news.",
+  "url": "./2026-12-29.html",
+  "stories": 15
+ },
+ {
   "date": "2026-12-28",
   "label": "Monday, December 28, 2026",
   "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
