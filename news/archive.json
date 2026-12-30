@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-30",
+  "label": "Wednesday, December 30, 2026",
+  "headline": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+  "lede": "AI privacy, security, and ethical concerns dominate today's tech news with major corporate actions and research breakthroughs.",
+  "url": "./2026-12-30.html",
+  "stories": 18
+ },
+ {
   "date": "2026-12-29",
   "label": "Tuesday, December 29, 2026",
   "headline": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
