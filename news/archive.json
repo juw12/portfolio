@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-31",
+  "label": "Thursday, December 31, 2026",
+  "headline": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+  "lede": "AI models and chips face scrutiny as security breaches, smuggling, and feature rollbacks dominate the tech landscape.",
+  "url": "./2026-12-31.html",
+  "stories": 16
+ },
+ {
   "date": "2026-12-30",
   "label": "Wednesday, December 30, 2026",
   "headline": "Anthropic ends Claude data collection test from desktops after privacy backlash",
