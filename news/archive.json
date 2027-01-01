@@ -1,5 +1,13 @@
 [
  {
+  "date": "2027-01-01",
+  "label": "Friday, January 1, 2027",
+  "headline": "The AI graveyard: a running list of projects and startups that didn’t make it",
+  "lede": "AI projects face setbacks, while chip smuggling and data center energy use dominate headlines.",
+  "url": "./2027-01-01.html",
+  "stories": 14
+ },
+ {
   "date": "2026-12-31",
   "label": "Thursday, December 31, 2026",
   "headline": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
