@@ -1,5 +1,13 @@
 [
  {
+  "date": "2027-01-02",
+  "label": "Saturday, January 2, 2027",
+  "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+  "lede": "Data breaches and regulatory changes dominate AI news as companies face scrutiny and competition intensifies.",
+  "url": "./2027-01-02.html",
+  "stories": 13
+ },
+ {
   "date": "2027-01-01",
   "label": "Friday, January 1, 2027",
   "headline": "The AI graveyard: a running list of projects and startups that didn’t make it",
